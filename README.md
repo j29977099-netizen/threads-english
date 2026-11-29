@@ -1,6 +1,6 @@
 # Threads: «Английский по-американски»
 
-Content and publishing system for an English tutor's Threads account. Claude plans and writes posts. GitHub Actions hands each one to Zernio (zernio.com, free for one account) up to 30 hours ahead with its exact time, and Zernio publishes it on the minute with its own Meta-approved app. GitHub's cron often runs only every few hours, so the timing never depends on it. Everything runs even when nobody's computer is on.
+Content and publishing system for an English tutor's Threads account. GitHub Actions hands main posts to Zernio up to 30 hours ahead with their scheduled time. Zernio publishes these independently of the computer. Quiz answer replies cannot be scheduled ahead and depend on a runner being available after their due time. GitHub's cron can be delayed by several hours.
 
 ```
 Claude cloud routine (weekly)          GitHub repo                      GitHub Actions (every 15 min)
@@ -12,7 +12,7 @@ Claude cloud routine (weekly)          GitHub repo                      GitHub A
 
 The Zernio API key lives only in GitHub Secrets. Claude never sees it, and the routine doesn't need it.
 
-**Two publishing routes** (`PUBLISH_BACKEND`, a repository variable): `zernio` (default) needs no Meta developer account but can't post polls, so quizzes take answers in the comments. Reveals are replied under their quiz through Zernio's inbox endpoint, which can't schedule: the **Threads answer reveals** cloud routine runs `publish.py --platform threads --replies-only` at 06:15 and 16:15 UTC, and GitHub runs (`--reply-grace 45`) post a reveal only if the routine missed it. `threads` uses Meta's Threads API directly with your own app and token, and adds native polls and reveals as replies. `tools/qc.py` rejects anything the active route can't post.
+**Two publishing routes** (`PUBLISH_BACKEND`, a repository variable): `zernio` (default) needs no Meta developer account but can't post polls, so quizzes take answers in the comments. Reveals are replied under their quiz through Zernio's inbox endpoint, which can't schedule. The former cloud reveal routine is unavailable; GitHub now handles due reveals without an extra grace period. Reveals remain eligible for 24 hours after their due time, while unsent main posts retain the six-hour cutoff. Parent-publication, duplicate and per-run checks still apply. A skipped item stays skipped unless an operator explicitly appends a `requeued` event after reviewing the reason; published and failed items cannot be reopened this way. `threads` uses Meta's Threads API directly with your own app and token, and adds native polls and reveals as replies. `tools/qc.py` rejects anything the active route can't post.
 
 **Instagram** runs through the same publisher (`--platform instagram`) with its own queue and log. It needs the Instagram account connected in Zernio too (still free: up to 2 accounts). From 2026-11-28 each day's post is a Reel instead of a carousel: `tools/render_reel.py` plays the slide cards one after another in a 1080x1920 video with its own sound, and the publisher uploads the video to Zernio's storage (GitHub serves `.mp4` files as `application/octet-stream`) and posts it with its cover, on the profile grid too. A queue entry with `images` still goes out as a carousel.
 

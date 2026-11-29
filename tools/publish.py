@@ -5,9 +5,8 @@ Two backends, chosen with PUBLISH_BACKEND:
           so no Meta developer account is needed. No polls. A reveal goes out
           as the account's own reply under its quiz (Zernio's inbox reply
           endpoint), which Zernio cannot schedule: it is posted by the first
-          run after its time. The "Threads answer reveals" cloud routine runs
-          --replies-only at 06:15 and 16:15 UTC so that run is on time; GitHub
-          runs pass --reply-grace and only step in when the routine missed it.
+          run after its time. GitHub handles due reveals without a grace
+          period; the former cloud reveal routine is no longer available.
   threads Meta's Threads API directly, with your own app and token. Supports
           polls and replies.
 
@@ -32,7 +31,8 @@ Safety rails:
   - zernio: a post Zernio marked failed (say, while the account was
     suspended) is retried in place through its retry endpoint once the
     account is connected again, never re-created under the same key;
-  - posts more than MAX_LATENESS late are skipped, not dumped in a burst;
+  - main posts more than MAX_LATENESS late are skipped, not dumped in a burst;
+    quiz answer replies have MAX_REVEAL_LATENESS to survive delayed runners;
   - any failure or skip makes the run exit 1 so the workflow opens an issue.
 
     python tools/publish.py --dry-run --now 2026-11-09T06:05:00Z
@@ -65,6 +65,9 @@ ZERNIO_LOOKAHEAD = timedelta(hours=30)
 SCHEDULE_MARGIN = timedelta(minutes=2)
 MAX_ATTEMPTS = 3
 MAX_LATENESS = timedelta(hours=6)
+# Reveals cannot be scheduled ahead. A late answer still completes its quiz,
+# while a late main post would add an unwanted extra post to today's feed.
+MAX_REVEAL_LATENESS = timedelta(hours=24)
 MAX_PER_RUN = 4
 STATUS_CHECKS = 12
 STATUS_INTERVAL = 5
@@ -373,6 +376,10 @@ class Log:
             st.pop("zernio_id", None)
         elif kind == "attempt_failed":
             st["attempts"] += 1
+        elif kind == "requeued" and st["status"] == "skipped":
+            # Explicit, append-only operator recovery; retain attempts and IDs
+            # so the normal duplicate and retry guards still apply.
+            st["status"] = "pending"
         elif kind in TERMINAL:
             st["status"] = kind
             if kind == "published":
@@ -445,7 +452,10 @@ class Publisher:
             state = self.log.get(pid)
             started = state.get("container_id") or state.get("zernio_id")
             late = now - parse_time(post["publish_at"])
-            if late > MAX_LATENESS and not started:
+            lateness_limit = (MAX_REVEAL_LATENESS
+                              if self.replies and post.get("kind") == "reveal" and post.get("reply_to")
+                              else MAX_LATENESS)
+            if late > lateness_limit and not started:
                 self._finish(pid, "skipped", "stale: %d h late" % (late.total_seconds() // 3600), dry_run)
                 continue
 

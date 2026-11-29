@@ -331,6 +331,44 @@ class ZernioPublisherTest(Harness):
         pub = ZernioPublisher(self.api, Log(self.log_path), clock=lambda: parse_time(when), **kwargs)
         return pub.run(posts, parse_time(when))
 
+    def test_delayed_runner_publishes_answer_but_skips_stale_main_post(self):
+        self.run_at("2026-11-09T06:05:00Z", [ZQUIZ])
+        late_main = post("late-main", ZREVEAL["publish_at"])
+        report = self.run_at("2026-11-10T14:28:01Z", [ZQUIZ, ZREVEAL, late_main])
+        self.assertEqual(self.outcomes(report), {"d2-reveal": "published", "late-main": "skipped"})
+        self.assertEqual(self.api.owner_replies("tz1"), [ZREVEAL["text"]])
+        self.assertEqual(list(self.api.posts), ["z1"])
+        self.assertEqual(self.run_at("2026-11-10T15:00:00Z", [ZQUIZ, ZREVEAL, late_main]), [])
+
+    def test_reveal_older_than_one_day_is_still_skipped(self):
+        self.run_at("2026-11-09T06:05:00Z", [ZQUIZ])
+        report = self.run_at("2026-11-11T06:15:01Z", [ZQUIZ, ZREVEAL])
+        self.assertEqual(self.outcomes(report), {"d2-reveal": "skipped"})
+        self.assertEqual(self.api.owner_replies("tz1"), [])
+
+    def test_explicitly_requeued_reveal_checks_for_existing_answer(self):
+        self.run_at("2026-11-09T06:05:00Z", [ZQUIZ])
+        log = Log(self.log_path)
+        log.write("d2-reveal", "skipped", error="stale: 8 h late")
+        self.assertEqual(self.run_at("2026-11-10T15:00:00Z", [ZQUIZ, ZREVEAL]), [])
+        self.api.comments["tz1"] = [
+            {"id": "r9", "message": ZREVEAL["text"], "from": {"isOwner": True}, "url": "https://t/r9"}]
+        log.write("d2-reveal", "requeued", reason="Reviewed scheduler delay")
+        report = self.run_at("2026-11-10T15:01:00Z", [ZQUIZ, ZREVEAL])
+        self.assertEqual(report, [("d2-reveal", "published", "https://t/r9")])
+        self.assertEqual(self.api.keys, ["d1-quiz.0"])
+        self.assertEqual(self.event("d2-reveal", "published")["media_id"], "r9")
+
+    def test_requeue_cannot_reopen_published_or_failed_posts(self):
+        log = Log(self.log_path)
+        log.write("published-item", "published", media_id="m1")
+        log.write("failed-item", "failed", error="invalid content")
+        for pid in ["published-item", "failed-item"]:
+            log.write(pid, "requeued", reason="must not reopen")
+        replayed = Log(self.log_path)
+        self.assertEqual(replayed.get("published-item")["status"], "published")
+        self.assertEqual(replayed.get("failed-item")["status"], "failed")
+
     def test_github_run_leaves_a_due_reveal_to_the_routine_first(self):
         self.run_at("2026-11-09T06:05:00Z", [ZQUIZ])
         grace = timedelta(minutes=45)
