@@ -1,66 +1,872 @@
 {
-  "note": "Rolling 30-day plan. Day 1 is the first publishing day; dates assume launch on Mon 2026-11-09 and shift if launch moves. cat: Q quiz/exercise, V vocabulary/American English, G grammar/mistakes, T learning tip, B brand/promo. A quiz is never explained in the same day's other post; its reveal is a reply the next day. From 2026-11-13 a day has two posts only: p1 at 06:00Z and one evening post at 16:00Z. Where the queue already holds a 16:00Z post for a date, that date's p2 entry is skipped. From 2026-11-18 one evening a week is a 🎓 post about the teacher's students (strategy/students.json); they are queued by hand through 2026-12-23, so the p2 entries of 18 and 25 November and 2 December are skipped, and the posts they displaced sit on 6, 7 and 9 December.",
+  "note": "Rolling 30-day plan. Day 1 is the first publishing day; dates assume launch on Mon 2026-11-09 and shift if launch moves. cat: Q quiz/exercise, V vocabulary/American English, G grammar/mistakes, T learning tip, B brand/promo. A quiz is never explained in the same day's other post; its reveal is a reply the next day. From 2026-11-13 a day has two posts only: p1 at 06:00Z and one evening post at 16:00Z. Where the queue already holds a 16:00Z post for a date, that date's p2 entry is skipped. From 2026-11-18 one evening a week is a 🎓 post about the teacher's students (strategy/students.json); they are queued by hand through 2026-12-23, so the p2 entries of 18 and 25 November and 2 December are skipped, and the posts they displaced sit on 6, 7 and 9 December. Updated 2026-11-29: future slots through 2026-12-11 reconciled against publish_at. Added planning ideas through 2027-01-07; ideas are not queued posts. Existing evening entries take precedence. Legacy idioms on Dec 7-9 remain queued; do not silently duplicate or remove them. Recheck topic history before writing any later idea.",
   "start": "2026-11-09",
   "days": [
-    {"day": 1, "date": "2026-11-09", "p1": {"cat": "Q", "series": "🧩 Проверь себя", "topic": "look forward to + -ing", "sample": 1},
-                                      "p2": {"cat": "V", "series": "📚 vs 🇺🇸", "topic": "How are you? — что отвечают в жизни", "graphic": true, "sample": 2}},
-    {"day": 2, "date": "2026-11-10", "p1": {"cat": "Q", "series": "🔥 Только одно правильное", "topic": "explain something to someone", "sample": 3},
-                                      "p2": {"cat": "V", "series": "📌 Выражение дня", "topic": "figure out", "sample": 4}},
-    {"day": 3, "date": "2026-11-11", "p1": {"cat": "Q", "series": "🧩 Проверь себя", "topic": "Present Perfect vs Past Simple (quiz card)", "graphic": true, "sample": 5},
-                                      "p2": {"cat": "G", "series": "👀 Ошибки", "topic": "5 ошибок, которые выдают русскоговорящего", "graphic": true, "sample": 6}},
-    {"day": 4, "date": "2026-11-12", "p1": {"cat": "Q", "series": "🇷🇺 → 🇺🇸 Переведи", "topic": "«Раньше я жил в Чикаго…» → used to", "sample": 7},
-                                      "p2": {"cat": "B", "series": "👋 О занятиях", "topic": "Кто ведёт аккаунт и с чем помогаю", "sample": 10}},
-    {"day": 5, "date": "2026-11-13", "p1": {"cat": "Q", "series": "💬 Что он имел в виду?", "topic": "«Sure.» в ответ на просьбу: раздражён, занят или просто согласен?"},
-                                      "p2": {"cat": "V", "series": "☕️ Как говорят в США", "topic": "For here or to go?", "sample": 9}},
-    {"day": 6, "date": "2026-11-14", "p1": {"cat": "Q", "series": "🧩 Phrasal verb", "topic": "pick up the kids from school"},
-                                      "p2": {"cat": "G", "series": "Мини-урок", "topic": "used to / be used to / get used to", "graphic": true}},
-    {"day": 7, "date": "2026-11-15", "p1": {"cat": "T", "series": "Вопрос аудитории", "topic": "Что мешает заговорить: страх, слова, грамматика, на слух? (ответы в комментариях, исследование аудитории)"},
-                                      "p2": {"cat": "T", "series": "💡 Совет", "topic": "Почему понимаешь, но не можешь говорить"}},
-    {"day": 8, "date": "2026-11-16", "p1": {"cat": "Q", "series": "➡️ А дальше что?", "topic": "«We should hang out sometime!» — как превратить вежливость в план"},
-                                      "p2": {"cat": "V", "series": "📌 Выражение дня", "topic": "to run late"}},
-    {"day": 9, "date": "2026-11-17", "p1": {"cat": "V", "series": "📚 vs 🇺🇸", "topic": "I'm very tired → I'm beat / wiped out / exhausted"},
-                                      "p2": {"cat": "G", "series": "Мини-урок", "topic": "for / since / ago — схема", "graphic": true}},
-    {"day": 10, "date": "2026-11-18", "p1": {"cat": "Q", "series": "🛟 Спасаем разговор", "topic": "Дважды переспросили, а смысл не дошёл: что сказать вместо третьего «repeat»"},
-                                       "p2": {"cat": "G", "series": "👀 Ошибки", "topic": "I'm living here 5 years → I've been living here for 5 years", "graphic": true}},
-    {"day": 11, "date": "2026-11-19", "p1": {"cat": "Q", "series": "🇷🇺 → 🇺🇸 Переведи", "topic": "«Я не против» → I don't mind"},
-                                       "p2": {"cat": "V", "series": "☕️ Как говорят в США", "topic": "В аэропорту: check in, carry-on, boarding pass, layover", "graphic": true}},
-    {"day": 12, "date": "2026-11-20", "p1": {"cat": "Q", "series": "🧩 Phrasal verb", "topic": "turn down an offer"},
-                                       "p2": {"cat": "V", "series": "💪 Английский с характером", "topic": "Коллега просит выйти в субботу: отказать мягко, твёрдо, с условием"}},
-    {"day": 13, "date": "2026-11-21", "p1": {"cat": "Q", "series": "☕️ Как говорят в США", "topic": "Can I take a rain check? — что это значит"},
-                                       "p2": {"cat": "B", "series": "👋 О занятиях", "topic": "Как проходит занятие (needs teacher's details)"}},
-    {"day": 14, "date": "2026-11-22", "p1": {"cat": "V", "series": "💪 Английский с характером", "topic": "Непрошеный совет: «Thanks, I'll keep that in mind.» / «I appreciate it, but I've got it covered.» / «Let me try it my way first — I'll ask if I get stuck.»"},
-                                       "p2": {"cat": "V", "series": "«…» Как сказать по-английски", "topic": "«у меня нет настроения» (уже в очереди)"}},
-    {"day": 15, "date": "2026-11-23", "p1": {"cat": "Q", "series": "➡️ А дальше что?", "topic": "«How was your weekend?» — «Good.» И тишина. Добавь одну деталь и верни вопрос: «Pretty good! I finally tried that new taco place. How about you?»"},
-                                       "p2": {"cat": "V", "series": "🗽 Идиома дня", "topic": "spill the beans (уже в очереди)"}},
-    {"day": 16, "date": "2026-11-24", "p1": {"cat": "V", "series": "📚 vs 🇺🇸", "topic": "Goodbye → See ya / Take care / Have a good one"},
-                                       "p2": {"cat": "T", "series": "💡 Совет", "topic": "Shadowing: как подтянуть произношение за 10 минут в день"}},
-    {"day": 17, "date": "2026-11-25", "p1": {"cat": "Q", "series": "💬 Что он имел в виду?", "topic": "«I'll think about it.» в ответ на предложение: согласие, отказ или правда подумает? Чаще мягкое «нет» или «не сейчас»; уточнить: «Sure! When should I check back with you?»"},
-                                       "p2": {"cat": "G", "series": "👀 Ошибки", "topic": "Без will после if / when", "graphic": true}},
-    {"day": 18, "date": "2026-11-26", "p1": {"cat": "Q", "series": "☕️ Как говорят в США", "topic": "Thanksgiving: что такое leftovers"},
-                                       "p2": {"cat": "V", "series": "☕️ Как говорят в США", "topic": "Thanksgiving: слова и фразы праздника", "graphic": true}},
-    {"day": 19, "date": "2026-11-27", "p1": {"cat": "Q", "series": "🇷🇺 → 🇺🇸 Переведи", "topic": "«Оно того стоит?» → Is it worth it? (Black Friday)"},
-                                       "p2": {"cat": "G", "series": "Мини-урок", "topic": "-ed vs -ing: bored / boring, interested / interesting", "graphic": true}},
-    {"day": 20, "date": "2026-11-28", "p1": {"cat": "Q", "series": "🛟 Спасаем разговор", "topic": "Слово вылетело из головы (colander): опиши предмет — «the bowl with holes that you drain pasta in», «What's it called…?»"},
-                                       "p2": {"cat": "B", "series": "👋 О занятиях", "topic": "Кому подойдут занятия"}},
-    {"day": 21, "date": "2026-11-29", "p1": {"cat": "Q", "series": "💬 Что он имел в виду?", "topic": "«Not bad!» про твою работу: похвала или критика? Обычно сдержанная похвала; многое решает интонация"},
-                                       "p2": {"cat": "V", "series": "Мини-урок", "topic": "Звуки th: think и this", "graphic": true}},
-    {"day": 22, "date": "2026-11-30", "p1": {"cat": "Q", "series": "🧩 Проверь себя", "topic": "a / an по звуку: an honest, a university (перенесён с 13 ноября, уже в очереди)"},
-                                       "p2": {"cat": "G", "series": "Мини-урок", "topic": "for / since / ago — схема (уже в очереди)"}},
-    {"day": 23, "date": "2026-12-01", "p1": {"cat": "Q", "series": "🛟 Спасаем разговор", "topic": "Сказал(а) «Yes», не поняв вопроса: как отыграть назад — «Sorry, I think I misunderstood. Could you ask that again?»"},
-                                       "p2": {"cat": "G", "series": "Мини-урок", "topic": "Косвенные вопросы", "graphic": true}},
-    {"day": 24, "date": "2026-12-02", "p1": {"cat": "Q", "series": "🧩 Проверь себя", "topic": "since vs for (перенесён с 16 ноября, уже в очереди)"},
-                                       "p2": {"cat": "V", "series": "☕️ Как говорят в США", "topic": "В аэропорту: check in, carry-on, boarding pass, layover (уже в очереди)"}},
-    {"day": 25, "date": "2026-12-03", "p1": {"cat": "Q", "series": "➡️ А дальше что?", "topic": "Комплимент от незнакомца: «I love your jacket!» — что сказать кроме «Thank you»: «Thanks! I got it on sale.» и вернуть комплимент"},
-                                       "p2": {"cat": "V", "series": "☕️ Как говорят в США", "topic": "Фразы для собеседования", "graphic": true}},
-    {"day": 26, "date": "2026-12-04", "p1": {"cat": "V", "series": "💪 Английский с характером", "topic": "Слишком личный вопрос (How much do you make?): «I'd rather not say.» / «That's a bit personal.» / с юмором: «Enough to get by!»"},
-                                       "p2": {"cat": "G", "series": "Мини-урок", "topic": "make vs do", "graphic": true}},
-    {"day": 27, "date": "2026-12-05", "p1": {"cat": "Q", "series": "🔥 Только одно правильное", "topic": "say vs tell (перенесён с 18 ноября, уже в очереди)"},
-                                       "p2": {"cat": "B", "series": "👋 О занятиях", "topic": "Почему именно американский английский"}},
-    {"day": 28, "date": "2026-12-06", "p1": {"cat": "T", "series": "Вопрос аудитории", "topic": "Сколько времени в день ты занимаешься английским?"},
-                                       "p2": {"cat": "G", "series": "Карусель", "topic": "Итоги недели", "graphic": true}},
-    {"day": 29, "date": "2026-12-07", "p1": {"cat": "Q", "series": "🧩 Проверь себя", "topic": "much / many: How ___ money"},
-                                       "p2": {"cat": "V", "series": "📌 Выражение дня", "topic": "I'm down (= I'm in)"}},
-    {"day": 30, "date": "2026-12-08", "p1": {"cat": "Q", "series": "Карусель", "topic": "Челлендж месяца: 10 вопросов", "graphic": true},
-                                       "p2": {"cat": "B", "series": "👋 О занятиях", "topic": "Итоги месяца и приглашение на занятия"}}
+    {
+      "day": 1,
+      "date": "2026-11-09",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Проверь себя",
+        "topic": "look forward to + -ing",
+        "sample": 1
+      },
+      "p2": {
+        "cat": "V",
+        "series": "📚 vs 🇺🇸",
+        "topic": "How are you? — что отвечают в жизни",
+        "graphic": true,
+        "sample": 2
+      }
+    },
+    {
+      "day": 2,
+      "date": "2026-11-10",
+      "p1": {
+        "cat": "Q",
+        "series": "🔥 Только одно правильное",
+        "topic": "explain something to someone",
+        "sample": 3
+      },
+      "p2": {
+        "cat": "V",
+        "series": "📌 Выражение дня",
+        "topic": "figure out",
+        "sample": 4
+      }
+    },
+    {
+      "day": 3,
+      "date": "2026-11-11",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Проверь себя",
+        "topic": "Present Perfect vs Past Simple (quiz card)",
+        "graphic": true,
+        "sample": 5
+      },
+      "p2": {
+        "cat": "G",
+        "series": "👀 Ошибки",
+        "topic": "5 ошибок, которые выдают русскоговорящего",
+        "graphic": true,
+        "sample": 6
+      }
+    },
+    {
+      "day": 4,
+      "date": "2026-11-12",
+      "p1": {
+        "cat": "Q",
+        "series": "🇷🇺 → 🇺🇸 Переведи",
+        "topic": "«Раньше я жил в Чикаго…» → used to",
+        "sample": 7
+      },
+      "p2": {
+        "cat": "B",
+        "series": "👋 О занятиях",
+        "topic": "Кто ведёт аккаунт и с чем помогаю",
+        "sample": 10
+      }
+    },
+    {
+      "day": 5,
+      "date": "2026-11-13",
+      "p1": {
+        "cat": "Q",
+        "series": "💬 Что он имел в виду?",
+        "topic": "«Sure.» в ответ на просьбу: раздражён, занят или просто согласен?"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "☕️ Как говорят в США",
+        "topic": "For here or to go?",
+        "sample": 9
+      }
+    },
+    {
+      "day": 6,
+      "date": "2026-11-14",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Phrasal verb",
+        "topic": "pick up the kids from school"
+      },
+      "p2": {
+        "cat": "G",
+        "series": "Мини-урок",
+        "topic": "used to / be used to / get used to",
+        "graphic": true
+      }
+    },
+    {
+      "day": 7,
+      "date": "2026-11-15",
+      "p1": {
+        "cat": "T",
+        "series": "Вопрос аудитории",
+        "topic": "Что мешает заговорить: страх, слова, грамматика, на слух? (ответы в комментариях, исследование аудитории)"
+      },
+      "p2": {
+        "cat": "T",
+        "series": "💡 Совет",
+        "topic": "Почему понимаешь, но не можешь говорить"
+      }
+    },
+    {
+      "day": 8,
+      "date": "2026-11-16",
+      "p1": {
+        "cat": "Q",
+        "series": "➡️ А дальше что?",
+        "topic": "«We should hang out sometime!» — как превратить вежливость в план"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "📌 Выражение дня",
+        "topic": "to run late"
+      }
+    },
+    {
+      "day": 9,
+      "date": "2026-11-17",
+      "p1": {
+        "cat": "V",
+        "series": "📚 vs 🇺🇸",
+        "topic": "I'm very tired → I'm beat / wiped out / exhausted"
+      },
+      "p2": {
+        "cat": "G",
+        "series": "Мини-урок",
+        "topic": "for / since / ago — схема",
+        "graphic": true
+      }
+    },
+    {
+      "day": 10,
+      "date": "2026-11-18",
+      "p1": {
+        "cat": "Q",
+        "series": "🛟 Спасаем разговор",
+        "topic": "Дважды переспросили, а смысл не дошёл: что сказать вместо третьего «repeat»"
+      },
+      "p2": {
+        "cat": "G",
+        "series": "👀 Ошибки",
+        "topic": "I'm living here 5 years → I've been living here for 5 years",
+        "graphic": true
+      }
+    },
+    {
+      "day": 11,
+      "date": "2026-11-19",
+      "p1": {
+        "cat": "Q",
+        "series": "🇷🇺 → 🇺🇸 Переведи",
+        "topic": "«Я не против» → I don't mind"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "☕️ Как говорят в США",
+        "topic": "В аэропорту: check in, carry-on, boarding pass, layover",
+        "graphic": true
+      }
+    },
+    {
+      "day": 12,
+      "date": "2026-11-20",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Phrasal verb",
+        "topic": "turn down an offer"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "💪 Английский с характером",
+        "topic": "Коллега просит выйти в субботу: отказать мягко, твёрдо, с условием"
+      }
+    },
+    {
+      "day": 13,
+      "date": "2026-11-21",
+      "p1": {
+        "cat": "Q",
+        "series": "☕️ Как говорят в США",
+        "topic": "Can I take a rain check? — что это значит"
+      },
+      "p2": {
+        "cat": "B",
+        "series": "👋 О занятиях",
+        "topic": "Как проходит занятие (needs teacher's details)"
+      }
+    },
+    {
+      "day": 14,
+      "date": "2026-11-22",
+      "p1": {
+        "cat": "V",
+        "series": "💪 Английский с характером",
+        "topic": "Непрошеный совет: «Thanks, I'll keep that in mind.» / «I appreciate it, but I've got it covered.» / «Let me try it my way first — I'll ask if I get stuck.»"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "«…» Как сказать по-английски",
+        "topic": "«у меня нет настроения» (уже в очереди)"
+      }
+    },
+    {
+      "day": 15,
+      "date": "2026-11-23",
+      "p1": {
+        "cat": "Q",
+        "series": "➡️ А дальше что?",
+        "topic": "«How was your weekend?» — «Good.» И тишина. Добавь одну деталь и верни вопрос: «Pretty good! I finally tried that new taco place. How about you?»"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "spill the beans (уже в очереди)"
+      }
+    },
+    {
+      "day": 16,
+      "date": "2026-11-24",
+      "p1": {
+        "cat": "V",
+        "series": "📚 vs 🇺🇸",
+        "topic": "Goodbye → See ya / Take care / Have a good one"
+      },
+      "p2": {
+        "cat": "T",
+        "series": "💡 Совет",
+        "topic": "Shadowing: как подтянуть произношение за 10 минут в день"
+      }
+    },
+    {
+      "day": 17,
+      "date": "2026-11-25",
+      "p1": {
+        "cat": "Q",
+        "series": "💬 Что он имел в виду?",
+        "topic": "«I'll think about it.» в ответ на предложение: согласие, отказ или правда подумает? Чаще мягкое «нет» или «не сейчас»; уточнить: «Sure! When should I check back with you?»"
+      },
+      "p2": {
+        "cat": "G",
+        "series": "👀 Ошибки",
+        "topic": "Без will после if / when",
+        "graphic": true
+      }
+    },
+    {
+      "day": 18,
+      "date": "2026-11-26",
+      "p1": {
+        "cat": "Q",
+        "series": "☕️ Как говорят в США",
+        "topic": "Thanksgiving: что такое leftovers"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "☕️ Как говорят в США",
+        "topic": "Thanksgiving: слова и фразы праздника",
+        "graphic": true
+      }
+    },
+    {
+      "day": 19,
+      "date": "2026-11-27",
+      "p1": {
+        "cat": "Q",
+        "series": "🇷🇺 → 🇺🇸 Переведи",
+        "topic": "«Оно того стоит?» → Is it worth it? (Black Friday)"
+      },
+      "p2": {
+        "cat": "G",
+        "series": "Мини-урок",
+        "topic": "-ed vs -ing: bored / boring, interested / interesting",
+        "graphic": true
+      }
+    },
+    {
+      "day": 20,
+      "date": "2026-11-28",
+      "p1": {
+        "cat": "Q",
+        "series": "🛟 Спасаем разговор",
+        "topic": "Слово вылетело из головы (colander): опиши предмет — «the bowl with holes that you drain pasta in», «What's it called…?»"
+      },
+      "p2": {
+        "cat": "B",
+        "series": "👋 О занятиях",
+        "topic": "Кому подойдут занятия"
+      }
+    },
+    {
+      "day": 21,
+      "date": "2026-11-29",
+      "p1": {
+        "cat": "Q",
+        "series": "💬 Что он имел в виду?",
+        "topic": "«Not bad!» про твою работу: похвала или критика? Обычно сдержанная похвала; многое решает интонация"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "Мини-урок",
+        "topic": "Звуки th: think и this",
+        "graphic": true
+      }
+    },
+    {
+      "day": 22,
+      "date": "2026-11-30",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Новый стажёр ошибся, и ты за него заступаешься",
+        "topic": "a / an by sound"
+      },
+      "p2": {
+        "cat": "T",
+        "series": "🗣 Стесняешься своего акцента?",
+        "topic": "accent: stress and endings matter more than the accent"
+      }
+    },
+    {
+      "day": 23,
+      "date": "2026-12-01",
+      "p1": {
+        "cat": "Q",
+        "series": "🛟 Спасаем разговор",
+        "topic": "conversation rescue: said yes without understanding the question"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: on the fence"
+      }
+    },
+    {
+      "day": 24,
+      "date": "2026-12-02",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Рассказываешь новому коллеге о себе",
+        "topic": "since vs for"
+      },
+      "p2": {
+        "cat": "B",
+        "series": "🎓 Use it or lose it",
+        "topic": "students: keep-level",
+        "graphic": true
+      }
+    },
+    {
+      "day": 25,
+      "date": "2026-12-03",
+      "p1": {
+        "cat": "Q",
+        "series": "➡️ А дальше что?",
+        "topic": "what next: a compliment from a stranger (I love your jacket)"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: get cold feet",
+        "graphic": true
+      }
+    },
+    {
+      "day": 26,
+      "date": "2026-12-04",
+      "p1": {
+        "cat": "Q",
+        "series": "🔥 Пересказываешь, что сказал коллега",
+        "topic": "say vs tell"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "💪 Английский с характером",
+        "topic": "english with a backbone: a coworker asks how much you make"
+      }
+    },
+    {
+      "day": 27,
+      "date": "2026-12-05",
+      "p1": {
+        "cat": "Q",
+        "series": "💬 Что он имел в виду?",
+        "topic": "what did they mean: «Not bad!» about your work"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: cost an arm and a leg"
+      }
+    },
+    {
+      "day": 28,
+      "date": "2026-12-06",
+      "p1": {
+        "cat": "T",
+        "series": "🗣 Сколько времени на английский реально помещается в твой день?",
+        "topic": "audience question: realistic daily practice time"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "☕️ Как говорят в США",
+        "topic": "airport vocabulary"
+      }
+    },
+    {
+      "day": 29,
+      "date": "2026-12-07",
+      "p1": {
+        "cat": "Q",
+        "series": "🛟 Спасаем разговор",
+        "topic": "conversation rescue: a frozen video call when the words will not come"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: under the weather"
+      }
+    },
+    {
+      "day": 30,
+      "date": "2026-12-08",
+      "p1": {
+        "cat": "Q",
+        "series": "➡️ А дальше что?",
+        "topic": "what next: thanking a neighbor who took in your package"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: spill the beans"
+      }
+    },
+    {
+      "day": 31,
+      "date": "2026-12-09",
+      "p1": {
+        "cat": "Q",
+        "series": "💬 Что он имел в виду?",
+        "topic": "what did they mean: I will take it from here"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: call it a day"
+      }
+    },
+    {
+      "day": 32,
+      "date": "2026-12-10",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 До переезда один вечер, а вещи ещё не собраны",
+        "topic": "much vs many: time and boxes before a move"
+      },
+      "p2": {
+        "cat": "B",
+        "series": "🎓 Английский просто потому, что нравится",
+        "topic": "students: dubai",
+        "graphic": true
+      }
+    },
+    {
+      "day": 33,
+      "date": "2026-12-11",
+      "p1": {
+        "cat": "V",
+        "series": "☕️ Письмо готово, осталось сказать про вложение",
+        "topic": "work email: mentioning an attachment naturally",
+        "graphic": true
+      },
+      "p2": {
+        "cat": "V",
+        "series": "💪 Английский с характером",
+        "topic": "english with a backbone: a same-day request you cannot finish"
+      }
+    },
+    {
+      "day": 34,
+      "date": "2026-12-12",
+      "p1": {
+        "cat": "V",
+        "series": "☕️ Как говорят в США",
+        "topic": "restaurant: asking for separate checks"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "Как сказать по-английски",
+        "topic": "how to say: не торопись"
+      }
+    },
+    {
+      "day": 35,
+      "date": "2026-12-13",
+      "p1": {
+        "cat": "T",
+        "series": "🗣 Вопрос аудитории",
+        "topic": "Which everyday conversation would you like to rehearse?"
+      },
+      "p2": {
+        "cat": "T",
+        "series": "Совет",
+        "topic": "starting again: keep a two-minute version for busy days"
+      }
+    },
+    {
+      "day": 36,
+      "date": "2026-12-14",
+      "p1": {
+        "cat": "Q",
+        "series": "🛟 Спасаем разговор",
+        "topic": "meeting: losing your place halfway through a sentence"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: back to square one"
+      }
+    },
+    {
+      "day": 37,
+      "date": "2026-12-15",
+      "p1": {
+        "cat": "Q",
+        "series": "➡️ А дальше что?",
+        "topic": "landlord asks when maintenance can come by"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "Как сказать по-английски",
+        "topic": "how to say: я передумал"
+      }
+    },
+    {
+      "day": 38,
+      "date": "2026-12-16",
+      "p1": {
+        "cat": "Q",
+        "series": "💬 Что он имел в виду?",
+        "topic": "No rush in a work message: check the real deadline"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: the ball is in your court"
+      }
+    },
+    {
+      "day": 39,
+      "date": "2026-12-17",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Проверь себя",
+        "topic": "too vs enough: luggage that will not fit"
+      },
+      "p2": {
+        "cat": "B",
+        "series": "🎓 Английский как терапия",
+        "topic": "students: russia",
+        "graphic": true
+      }
+    },
+    {
+      "day": 40,
+      "date": "2026-12-18",
+      "p1": {
+        "cat": "V",
+        "series": "☕️ Как говорят в США",
+        "topic": "asking to reschedule a dentist appointment"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "💪 Английский с характером",
+        "topic": "declining unsolicited advice"
+      }
+    },
+    {
+      "day": 41,
+      "date": "2026-12-19",
+      "p1": {
+        "cat": "V",
+        "series": "📚 vs 🇺🇸",
+        "topic": "asking a friend to text when they get home"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: on the same page"
+      }
+    },
+    {
+      "day": 42,
+      "date": "2026-12-20",
+      "p1": {
+        "cat": "T",
+        "series": "🗣 Вопрос аудитории",
+        "topic": "What helps you ask a question when you feel shy?"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "✏️ Было → стало",
+        "topic": "a specific answer about a film instead of just good"
+      }
+    },
+    {
+      "day": 43,
+      "date": "2026-12-21",
+      "p1": {
+        "cat": "Q",
+        "series": "🛟 Спасаем разговор",
+        "topic": "mishearing a street address: check one number at a time"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: a change of pace"
+      }
+    },
+    {
+      "day": 44,
+      "date": "2026-12-22",
+      "p1": {
+        "cat": "Q",
+        "series": "➡️ А дальше что?",
+        "topic": "host asks about food preferences before dinner"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "Как сказать по-английски",
+        "topic": "how to say: мне не до этого"
+      }
+    },
+    {
+      "day": 45,
+      "date": "2026-12-23",
+      "p1": {
+        "cat": "Q",
+        "series": "💬 Что он имел в виду?",
+        "topic": "That works for me in a planning conversation"
+      },
+      "p2": {
+        "cat": "B",
+        "series": "🎓 Больше четырёх лет вместе",
+        "topic": "students: all",
+        "graphic": true
+      }
+    },
+    {
+      "day": 46,
+      "date": "2026-12-24",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Проверь себя",
+        "topic": "some vs any in statements about groceries"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: go with the flow"
+      }
+    },
+    {
+      "day": 47,
+      "date": "2026-12-25",
+      "p1": {
+        "cat": "V",
+        "series": "☕️ Как говорят в США",
+        "topic": "Christmas greetings: responding without assuming plans"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "💪 Английский с характером",
+        "topic": "declining another serving politely"
+      }
+    },
+    {
+      "day": 48,
+      "date": "2026-12-26",
+      "p1": {
+        "cat": "V",
+        "series": "📌 Выражение дня",
+        "topic": "get around to a postponed household task"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: out of the blue"
+      }
+    },
+    {
+      "day": 49,
+      "date": "2026-12-27",
+      "p1": {
+        "cat": "T",
+        "series": "🗣 Вопрос аудитории",
+        "topic": "A small conversation you would like to try next week"
+      },
+      "p2": {
+        "cat": "T",
+        "series": "Совет",
+        "topic": "starting again: one familiar phrase before a new topic"
+      }
+    },
+    {
+      "day": 50,
+      "date": "2026-12-28",
+      "p1": {
+        "cat": "Q",
+        "series": "🛟 Спасаем разговор",
+        "topic": "cashier speaks fast: ask which option they mean"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: get the hang of it"
+      }
+    },
+    {
+      "day": 51,
+      "date": "2026-12-29",
+      "p1": {
+        "cat": "Q",
+        "series": "➡️ А дальше что?",
+        "topic": "coworker asks about your plans for New Year"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "Как сказать по-английски",
+        "topic": "how to say: я тебя понимаю"
+      }
+    },
+    {
+      "day": 52,
+      "date": "2026-12-30",
+      "p1": {
+        "cat": "Q",
+        "series": "💬 Что он имел в виду?",
+        "topic": "Sounds like a plan after arranging a time"
+      },
+      "p2": {
+        "cat": "B",
+        "series": "🎓 Мои ученики",
+        "topic": "students: usa; use only approved group facts and a new angle"
+      }
+    },
+    {
+      "day": 53,
+      "date": "2026-12-31",
+      "p1": {
+        "cat": "V",
+        "series": "☕️ Как говорят в США",
+        "topic": "New Year wishes without a long speech"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: down to the wire"
+      }
+    },
+    {
+      "day": 54,
+      "date": "2027-01-01",
+      "p1": {
+        "cat": "T",
+        "series": "🗣 Вопрос аудитории",
+        "topic": "One situation to practice this year, without promises"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "💪 Английский с характером",
+        "topic": "declining a last-minute invitation"
+      }
+    },
+    {
+      "day": 55,
+      "date": "2027-01-02",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Проверь себя",
+        "topic": "borrow vs lend: asking a friend for a charger"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: a breath of fresh air"
+      }
+    },
+    {
+      "day": 56,
+      "date": "2027-01-03",
+      "p1": {
+        "cat": "V",
+        "series": "📚 vs 🇺🇸",
+        "topic": "responding when a friend changes plans"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "✏️ Было → стало",
+        "topic": "a specific answer about a book instead of interesting"
+      }
+    },
+    {
+      "day": 57,
+      "date": "2027-01-04",
+      "p1": {
+        "cat": "Q",
+        "series": "🛟 Спасаем разговор",
+        "topic": "cannot remember a place name: describe its location"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: learn the ropes"
+      }
+    },
+    {
+      "day": 58,
+      "date": "2027-01-05",
+      "p1": {
+        "cat": "Q",
+        "series": "➡️ А дальше что?",
+        "topic": "coworker asks what you are working on"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "Как сказать по-английски",
+        "topic": "how to say: я не успеваю"
+      }
+    },
+    {
+      "day": 59,
+      "date": "2027-01-06",
+      "p1": {
+        "cat": "Q",
+        "series": "💬 Что он имел в виду?",
+        "topic": "Let me get back to you: no answer yet"
+      },
+      "p2": {
+        "cat": "B",
+        "series": "🎓 Мои ученики",
+        "topic": "students: keep-level; use only approved group facts and a new angle"
+      }
+    },
+    {
+      "day": 60,
+      "date": "2027-01-07",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Проверь себя",
+        "topic": "fewer vs less: bags and space"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: in the long run"
+      }
+    }
   ]
 }

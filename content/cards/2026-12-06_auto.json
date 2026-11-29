@@ -1,0 +1,23 @@
+[
+  {
+    "template": "list",
+    "label": "ПИСЬМО ПО РАБОТЕ",
+    "title": "Файл во вложении",
+    "items": [
+      {
+        "text": "I've attached the file.",
+        "sub": "я прикрепил файл"
+      },
+      {
+        "text": "The schedule is attached.",
+        "sub": "расписание во вложении"
+      },
+      {
+        "text": "Sorry, I forgot the attachment. Here it is.",
+        "sub": "вложение забылось, вот оно"
+      }
+    ],
+    "cta": "Простая фраза для обычного письма",
+    "out": "media/2026-12-11-email-attachment.png"
+  }
+]

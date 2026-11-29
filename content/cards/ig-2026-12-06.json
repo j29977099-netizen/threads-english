@@ -1,0 +1,202 @@
+[
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-06-airport-bag.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "В АЭРОПОРТУ",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Регистрация",
+            "text": "Are you checking a bag?"
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Сотрудник спрашивает про багаж. Что ответить?"
+      },
+      {
+        "template": "list",
+        "label": "В АЭРОПОРТУ",
+        "title": "Багаж или\nручная кладь?",
+        "items": [
+          {
+            "text": "Yes, just one bag.",
+            "sub": "да, сдаю одну сумку"
+          },
+          {
+            "text": "No, just a carry-on.",
+            "sub": "нет, только ручная кладь"
+          }
+        ],
+        "cta": "Check a bag = сдать багаж"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-07-video-froze.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "СПАСАЕМ РАЗГОВОР",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Коллега",
+            "text": "Can you hear me?"
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Связь прерывается. Как попросить повторить?",
+        "photo": "brand/photos/laptop-video-lesson.jpg"
+      },
+      {
+        "template": "list",
+        "label": "СПАСАЕМ РАЗГОВОР",
+        "title": "Когда связь\nподводит",
+        "items": [
+          {
+            "text": "You froze for a second.",
+            "sub": "картинка на секунду зависла"
+          },
+          {
+            "text": "Could you repeat the last part?",
+            "sub": "повтори последнюю часть"
+          }
+        ],
+        "cta": "Попроси повторить только то, что пропало",
+        "photo": "brand/photos/laptop-video-lesson.jpg"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-08-neighbor-package.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "А ДАЛЬШЕ ЧТО?",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Сосед",
+            "text": "I brought your package inside."
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Посылка не промокла. Что сказать кроме Thank you?"
+      },
+      {
+        "template": "list",
+        "label": "А ДАЛЬШЕ ЧТО?",
+        "title": "Тёплое спасибо",
+        "items": [
+          {
+            "text": "Thanks for bringing it in.",
+            "sub": "спасибо, что занёс"
+          },
+          {
+            "text": "I really appreciate it.",
+            "sub": "я очень это ценю"
+          }
+        ],
+        "cta": "Конкретная благодарность звучит тепло"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-09-take-it-from-here.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "ЧТО ОН ИМЕЛ В ВИДУ?",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Коллега",
+            "text": "Thanks for flagging it. I'll take it from here."
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Коллега узнал о проблеме. Что он собирается делать?"
+      },
+      {
+        "template": "answer",
+        "label": "РАЗБОР",
+        "title": "Дальше я сам",
+        "answer": "I'll take it from here",
+        "why": [
+          "Дальше я займусь этим",
+          "Это ещё не значит, что проблема решена"
+        ],
+        "examples": [
+          "Is there anything else you need from me?"
+        ]
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-11-deadline.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "АНГЛИЙСКИЙ С ХАРАКТЕРОМ",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Коллега",
+            "text": "Can you finish it today?"
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Рабочий день заканчивается. Как обозначить свой срок?",
+        "photo": "brand/photos/office-leaving.jpg"
+      },
+      {
+        "template": "list",
+        "label": "АНГЛИЙСКИЙ С ХАРАКТЕРОМ",
+        "title": "Обозначь срок",
+        "items": [
+          {
+            "text": "I can get it to you tomorrow morning.",
+            "sub": "мягко"
+          },
+          {
+            "text": "I can't finish this today.",
+            "sub": "твёрдо"
+          },
+          {
+            "text": "I can do it today if we move the other deadline.",
+            "sub": "с условием"
+          }
+        ],
+        "cta": "Обещай то, что реально сделать",
+        "photo": "brand/photos/office-leaving.jpg"
+      }
+    ]
+  }
+]
