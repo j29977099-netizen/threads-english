@@ -506,12 +506,14 @@
       "p1": {
         "cat": "V",
         "series": "☕️ Как говорят в США",
-        "topic": "restaurant: asking for separate checks"
+        "topic": "restaurant: asking for separate checks",
+        "queued_id": "2026-12-12-p1-separate-checks"
       },
       "p2": {
         "cat": "V",
         "series": "Как сказать по-английски",
-        "topic": "how to say: не торопись"
+        "topic": "how to say: не торопись",
+        "queued_id": "2026-12-12-p2-take-your-time"
       }
     },
     {
@@ -520,12 +522,14 @@
       "p1": {
         "cat": "T",
         "series": "🗣 Вопрос аудитории",
-        "topic": "Which everyday conversation would you like to rehearse?"
+        "topic": "audience question: which everyday conversation to rehearse",
+        "queued_id": "2026-12-13-p1-rehearse-a-scene"
       },
       "p2": {
         "cat": "T",
         "series": "Совет",
-        "topic": "starting again: keep a two-minute version for busy days"
+        "topic": "starting again: resume from a bookmark instead of restarting the whole course",
+        "queued_id": "2026-12-13-p2-restart-bookmark"
       }
     },
     {

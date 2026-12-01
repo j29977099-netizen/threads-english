@@ -1,0 +1,72 @@
+[
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-12-separate-checks.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "В РЕСТОРАНЕ",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Официант",
+            "text": "One check or separate checks?"
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Ужинали вместе. Платить хотите отдельно. Что ответить?"
+      },
+      {
+        "template": "list",
+        "label": "В РЕСТОРАНЕ",
+        "title": "Каждый\nза себя",
+        "items": [
+          {
+            "text": "Separate checks, please.",
+            "sub": "отдельные счета, пожалуйста"
+          },
+          {
+            "text": "Could we get separate checks?",
+            "sub": "можно нам отдельные счета?"
+          }
+        ],
+        "cta": "Лучше уточнить при заказе"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-13-restart-bookmark.mp4",
+    "countdown": "Идея через",
+    "cover_prompt": "Как вернуться, в конце ролика",
+    "slides": [
+      {
+        "template": "list",
+        "label": "ВОЗВРАЩАЕМСЯ",
+        "title": "Опять\nпервый урок?",
+        "items": [
+          "Был перерыв в английском",
+          "Hello уже знакомо",
+          "До новой темы снова не дошло"
+        ],
+        "photo": "brand/photos/desk-journal-laptop.jpg"
+      },
+      {
+        "template": "list",
+        "label": "ВОЗВРАЩАЕМСЯ",
+        "title": "Оставь себе\nточку входа",
+        "items": [
+          "Открой последнее упражнение",
+          "Проверь, что ещё помнишь",
+          "Повтори только то, что мешает"
+        ],
+        "cta": "Перед паузой запиши страницу и упражнение",
+        "photo": "brand/photos/desk-journal-laptop.jpg"
+      }
+    ]
+  }
+]
