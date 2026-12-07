@@ -1,0 +1,197 @@
+[
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-14-lost-my-place.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "НА СОЗВОНЕ",
+        "messages": [
+          {
+            "name": "Коллега",
+            "text": "Sorry, go ahead.",
+            "from": "them"
+          },
+          {
+            "name": "Ты",
+            "typing": true,
+            "from": "me"
+          }
+        ],
+        "question": "Тебя перебили. Как спросить, на чём ты остановился?"
+      },
+      {
+        "template": "list",
+        "label": "НА СОЗВОНЕ",
+        "title": "Вернись к мысли",
+        "items": [
+          {
+            "text": "Where was I?",
+            "sub": "на чём я остановился?"
+          },
+          {
+            "text": "I lost my train of thought.",
+            "sub": "я потерял нить разговора"
+          }
+        ],
+        "cta": "Сделай паузу и продолжай"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-15-maintenance-time.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "ДОМА В США",
+        "messages": [
+          {
+            "name": "Хозяин квартиры",
+            "text": "Can maintenance come by at noon?",
+            "from": "them"
+          },
+          {
+            "name": "Ты",
+            "typing": true,
+            "from": "me"
+          }
+        ],
+        "question": "В полдень ты на работе. Как предложить другое время?"
+      },
+      {
+        "template": "list",
+        "label": "ДОМА В США",
+        "title": "Назови время",
+        "items": [
+          {
+            "text": "I’ll be at work then.",
+            "sub": "в это время я буду на работе"
+          },
+          {
+            "text": "Would five work?",
+            "sub": "в пять удобно?"
+          }
+        ],
+        "cta": "Work здесь значит подходить"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-16-no-rush.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "РАБОЧИЙ ЧАТ",
+        "messages": [
+          {
+            "name": "Коллега",
+            "text": "No rush, but can you check this?",
+            "from": "them"
+          },
+          {
+            "name": "Ты",
+            "typing": true,
+            "from": "me"
+          }
+        ],
+        "question": "Можно отложить до пятницы или лучше уточнить?"
+      },
+      {
+        "template": "list",
+        "label": "РАБОЧИЙ ЧАТ",
+        "title": "Проверь срок",
+        "items": [
+          {
+            "text": "No rush.",
+            "sub": "можно не спешить"
+          },
+          {
+            "text": "Is Friday okay?",
+            "sub": "в пятницу подойдёт?"
+          }
+        ],
+        "cta": "Точного срока в No rush нет"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-18-move-appointment.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "У СТОМАТОЛОГА",
+        "messages": [
+          {
+            "name": "Администратор",
+            "text": "Can you make it on Tuesday?",
+            "from": "them"
+          },
+          {
+            "name": "Ты",
+            "typing": true,
+            "from": "me"
+          }
+        ],
+        "question": "Во вторник никак. Как перенести запись?"
+      },
+      {
+        "template": "list",
+        "label": "У СТОМАТОЛОГА",
+        "title": "Меняем дату",
+        "items": [
+          {
+            "text": "Could we reschedule?",
+            "sub": "можно перенести запись?"
+          },
+          {
+            "text": "Is Thursday open?",
+            "sub": "в четверг есть время?"
+          }
+        ],
+        "cta": "Reschedule значит перенести"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-19-text-me-home.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "ПОСЛЕ ВЕЧЕРИНКИ",
+        "messages": [
+          {
+            "name": "Друг",
+            "text": "I’m heading home.",
+            "from": "them"
+          },
+          {
+            "name": "Ты",
+            "typing": true,
+            "from": "me"
+          }
+        ],
+        "question": "Как попросить друга написать, когда он доберётся?"
+      },
+      {
+        "template": "list",
+        "label": "ПОСЛЕ ВЕЧЕРИНКИ",
+        "title": "Дай знать",
+        "items": [
+          {
+            "text": "Text me when you get home.",
+            "sub": "напиши, когда доберёшься"
+          },
+          {
+            "text": "Made it home!",
+            "sub": "я уже дома!"
+          }
+        ],
+        "cta": "После when здесь ставим get"
+      }
+    ]
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "2026-12-14-p1-lost-my-place",
+    "publish_at": "2026-12-14T06:00:00Z",
+    "kind": "challenge",
+    "topic": "conversation rescue: losing your place on a call",
+    "topic_tag": "Английский язык",
+    "text": "🛟 Спасаем разговор\n\nНа созвоне тебя перебили. Коллега говорит Sorry, go ahead\n\nСлово снова у тебя, а мысль куда-то делась 😅\n\nКак попросишь коллегу напомнить, где оборвалась твоя мысль? Напиши одну фразу по-английски"
+  },
+  {
+    "id": "2026-12-14-i-square-one",
+    "publish_at": "2026-12-14T16:00:00Z",
+    "kind": "lesson",
+    "topic": "idiom: back to square one",
+    "topic_tag": "Английский язык",
+    "text": "🗽 Идиома дня: back to square one\n\nДословно возвращаемся на первую клетку\nА по смыслу приходится начинать с нуля\n\nThe buyer backed out. We’re back to square one\nПокупатель передумал. Начинаем всё сначала\n\nOne wrong click and I was back to square one\nОдин неверный клик, и мне пришлось всё переделывать\n\nИз-за чего тебе недавно пришлось начинать заново?"
+  },
+  {
+    "id": "2026-12-15-p1-maintenance-time",
+    "publish_at": "2026-12-15T06:00:00Z",
+    "kind": "challenge",
+    "topic": "what next: scheduling maintenance with the landlord",
+    "topic_tag": "Английский язык",
+    "text": "➡️ А дальше что?\n\nС утра под раковиной лужа. Хозяин квартиры в США пишет\n\nCan maintenance come by at noon?\n\nВ полдень ты на работе. Дома будешь только с пяти\n\nКак ответишь одним сообщением, чтобы договориться на пять?"
+  },
+  {
+    "id": "2026-12-15-r-lost-my-place",
+    "publish_at": "2026-12-15T06:15:00Z",
+    "kind": "reveal",
+    "reply_to": "2026-12-14-p1-lost-my-place",
+    "topic": "answer to conversation rescue: losing your place on a call",
+    "topic_tag": "Английский язык",
+    "text": "✅ Could you remind me where I left off?\nМожешь напомнить, на чём я остановился?\n\nС друзьями можно короче\nWhere was I?\n\nЕсли хочется объяснить паузу\nSorry, I lost my train of thought\n\nТак ты даёшь понять, что мысль потерялась и тебе нужна секунда"
+  },
+  {
+    "id": "2026-12-15-s-changed-mind",
+    "publish_at": "2026-12-15T16:00:00Z",
+    "kind": "lesson",
+    "topic": "how to say: я передумал",
+    "topic_tag": "Английский язык",
+    "text": "Как сказать по-английски: я передумал 🤔\n\nI’m having second thoughts - у меня появились сомнения\nI think I’ll pass - пожалуй, откажусь\nI’ve changed my mind - решение поменялось\nI’m definitely out - я точно не участвую\n\nИ ловушка\n\nI’ve changed my mind значит решение уже другое\nI’ve made up my mind значит решение принято\n\nСравни change my mind и make up my mind 👀"
+  },
+  {
+    "id": "2026-12-16-p1-no-rush",
+    "publish_at": "2026-12-16T06:00:00Z",
+    "kind": "quiz",
+    "topic": "what did they mean: no rush at work",
+    "topic_tag": "Английский язык",
+    "text": "💬 Что он имел в виду?\n\nНа работе в США в пятницу утром прилетает сообщение\n\nNo rush, but could you check these numbers?\n\nA) Проверять уже не нужно\nB) Можно не спешить, но проверить просят\nC) Срок точно в понедельник\n\nКакую букву напишешь в комментариях?",
+    "answer": "B"
+  },
+  {
+    "id": "2026-12-16-r-maintenance-time",
+    "publish_at": "2026-12-16T06:15:00Z",
+    "kind": "reveal",
+    "reply_to": "2026-12-15-p1-maintenance-time",
+    "topic": "answer to what next: scheduling maintenance with the landlord",
+    "topic_tag": "Английский язык",
+    "text": "✅ I’ll be at work then. Would five work?\nВ это время я буду на работе. В пять удобно?\n\nВ первой фразе work значит работа, а во второй значит подходить\n\nЕсли подойдёт любое время после пяти\nAnytime after five works for me"
+  },
+  {
+    "id": "2026-12-16-i-your-court",
+    "publish_at": "2026-12-16T16:00:00Z",
+    "kind": "lesson",
+    "topic": "idiom: the ball is in your court",
+    "topic_tag": "Английский язык",
+    "text": "🗽 Идиома дня: the ball is in your court\n\nБуквально мяч на твоей стороне корта\nВ разговоре теперь твой ход\n\nI sent you three dates. The ball is in your court\nЯ предложил три даты. Теперь тебе выбирать\n\nWe made an offer. The ball is in their court\nМы сделали предложение. Теперь решение за ними\n\nВ каком разговоре сейчас твой ход?"
+  },
+  {
+    "id": "2026-12-17-p1-bag-size",
+    "publish_at": "2026-12-17T06:00:00Z",
+    "kind": "quiz",
+    "topic": "too vs enough: a bag that will not fit",
+    "topic_tag": "Английский язык",
+    "text": "🧩 Чемодан никак не влезает на багажную полку 😅\n\nКак объяснить, что он слишком большой?\n\nA) It’s big enough to fit\nB) It’s too big to fit\nC) It’s not big enough to fit\n\nНапиши букву в комментариях",
+    "answer": "B"
+  },
+  {
+    "id": "2026-12-17-r-no-rush",
+    "publish_at": "2026-12-17T06:15:00Z",
+    "kind": "reveal",
+    "reply_to": "2026-12-16-p1-no-rush",
+    "topic": "answer to what did they mean: no rush at work",
+    "topic_tag": "Английский язык",
+    "text": "✅ Чаще всего это B) Можно не спешить, но проверить просят\n\nNo rush снимает спешку. А просьба could you check никуда не делась\n\nПро понедельник в сообщении ни слова. Если сегодня уже никак, уточни\n\nWould Monday morning work?\nУтро понедельника подойдёт?"
+  },
+  {
+    "id": "2026-12-18-p1-move-appointment",
+    "publish_at": "2026-12-18T06:00:00Z",
+    "kind": "lesson",
+    "topic": "US dentist: rescheduling an appointment",
+    "topic_tag": "Английский язык",
+    "text": "☕️ Как говорят в США\n\nЗвонишь стоматологу. В голове только cancel, а отменять запись совсем не хочется\n\nCould we reschedule my appointment?\nМожно перенести мою запись?\n\nЗабылось слово reschedule? Сразу предложи другой день\n\nCould I come in on Thursday instead?\nА можно вместо этого прийти в четверг?\n\nКакое слово у тебя вылетает из головы по телефону?"
+  },
+  {
+    "id": "2026-12-18-r-bag-size",
+    "publish_at": "2026-12-18T06:15:00Z",
+    "kind": "reveal",
+    "reply_to": "2026-12-17-p1-bag-size",
+    "topic": "answer to too vs enough: a bag that will not fit",
+    "topic_tag": "Английский язык",
+    "text": "✅ Правильно B) It’s too big to fit\n\nToo big значит слишком большой. Из-за размера чемодан не помещается\n\nА вот про саму полку можно сказать так\n\nThe bin isn’t big enough\nПолка недостаточно большая\n\nToo ставим перед big, а enough после"
+  },
+  {
+    "id": "2026-12-18-p2-advice",
+    "publish_at": "2026-12-18T16:00:00Z",
+    "kind": "lesson",
+    "topic": "english with a backbone: declining unsolicited advice",
+    "topic_tag": "Английский язык",
+    "text": "💪 Английский с характером\n\nТебе нужно выговориться, а друг уже расписал план действий на месяц\n\nМягко\nI just need to vent a little\nМне просто нужно немного выговориться\n\nТвёрдо\nI’m not looking for advice right now\nМне сейчас не нужны советы\n\nС условием\nIf I need advice, I’ll ask\nЕсли понадобится совет, я спрошу\n\nМожно сразу сказать, что тебе поможет. Could you just listen for a minute?\n\n🗣 Как ты даёшь понять, что хочется просто поговорить?"
+  },
+  {
+    "id": "2026-12-19-p1-text-me-home",
+    "publish_at": "2026-12-19T06:00:00Z",
+    "kind": "lesson",
+    "topic": "texting a friend after a late trip home",
+    "topic_tag": "Английский язык",
+    "text": "📚 vs 🇺🇸\n\nДруг уезжает с вечеринки в два ночи. Хочешь попросить его написать, когда доберётся\n\n📚 Please notify me upon arrival\nПрямо как письмо из службы доставки 😅\n\n🇺🇸 Text me when you get home\nНапиши, когда доберёшься домой\n\nА в ответ может прилететь всего три слова\nMade it home!\n\nЧто обычно пишут в вашем чате после встречи?"
+  },
+  {
+    "id": "2026-12-19-i-same-page",
+    "publish_at": "2026-12-19T16:00:00Z",
+    "kind": "lesson",
+    "topic": "idiom: on the same page",
+    "topic_tag": "Английский язык",
+    "text": "🗽 Идиома дня: on the same page\n\nСлово в слово на одной странице\nА в жизни это когда все одинаково понимают, о чём договорились\n\nAre we on the same page about the budget?\nМы одинаково понимаем, какой у нас бюджет?\n\nJust so we’re on the same page, we’re meeting at six, right?\nДавай сверимся, мы встречаемся в шесть, да?\n\nЧто ты обычно уточняешь перед встречей?"
+  }
+]
