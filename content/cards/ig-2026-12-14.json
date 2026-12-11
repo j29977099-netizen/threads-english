@@ -23,18 +23,18 @@
       {
         "template": "list",
         "label": "НА СОЗВОНЕ",
-        "title": "Вернись к мысли",
+        "title": "Попроси подсказку",
         "items": [
           {
-            "text": "Where was I?",
-            "sub": "на чём я остановился?"
+            "text": "Could you remind me where I left off?",
+            "sub": "Можешь напомнить, на чём я остановился?"
           },
           {
-            "text": "I lost my train of thought.",
-            "sub": "я потерял нить разговора"
+            "text": "Where was I?",
+            "sub": "На чём я остановился?"
           }
         ],
-        "cta": "Сделай паузу и продолжай"
+        "cta": "Вторая фраза короче"
       }
     ]
   },
