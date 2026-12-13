@@ -1,0 +1,128 @@
+[
+  {
+    "id": "2026-12-20-p1-which-file",
+    "publish_at": "2026-12-20T06:00:00Z",
+    "kind": "tip",
+    "topic": "audience question: asking for clarification on a call",
+    "topic_tag": "Английский язык",
+    "text": "На созвоне кто-то говорит Open the file, please\n\nВ чате три файла. Один называется final, второй final_2, а третий почему-то final_REAL 😅\n\nМожно потратить минуту на угадайку. Я бы перебил\n\nSorry, which file do you mean? The one you just sent?\n\nИзвини, ты про какой файл? Про тот, что ты только что прислал?\n\n🗣 В какой момент тебе уже неловко переспросить?"
+  },
+  {
+    "id": "2026-12-20-p2-film",
+    "publish_at": "2026-12-20T16:00:00Z",
+    "kind": "lesson",
+    "topic": "a specific answer about a film instead of just good",
+    "topic_tag": "Английский язык",
+    "text": "Выходишь из кино. Имя героя уже забылось, зато отлично помнишь, сколько раз хотелось посмотреть на часы\n\nWhat’d you think?\nIt was good\nSo you’d watch it again?\n\nПересматривать? Тут хочется забрать своё good обратно\n\nЯ бы оставил от этой вежливости ровно половину\n\nI liked it, but it dragged a little in the middle\n\nМне понравилось, но в середине фильм немного затянулся\n\nНа уроке я бы остановился на I liked it, but… и отдал вторую половину фразы тебе. Какой фильм сейчас пришёл в голову?"
+  },
+  {
+    "id": "2026-12-21-p1-street-number",
+    "publish_at": "2026-12-21T06:00:00Z",
+    "kind": "challenge",
+    "topic": "conversation rescue: street number",
+    "topic_tag": "Английский язык",
+    "text": "Друг в США звонит и просит вызвать ему такси. В трубке трещит, а ты слышишь что-то между fifteen и fifty\n\nПопросить повторить можно. Но что, если во второй раз услышишь ровно то же самое?\n\n🛟 Как проверить номер дома на Pine Street, чтобы друг не шёл пешком от 15 до 50?"
+  },
+  {
+    "id": "2026-12-21-p2-change-of-pace",
+    "publish_at": "2026-12-21T16:00:00Z",
+    "kind": "lesson",
+    "topic": "idiom: a change of pace",
+    "topic_tag": "Английский язык",
+    "text": "Представь, ты сообщаешь друзьям, что идёшь в поход. Людям, которые видели, как ты вызываешь такси до соседнего дома\n\nИ всё же на вопрос Why hiking? можно ответить\n\nI spend all day at a desk. I thought it’d be a nice change of pace\n\nВесь день за столом. Подумал, будет приятно сменить обстановку\n\nA change of pace может быть и в другую сторону. После недели экскурсий день у бассейна тоже вполне сойдёт 🏖️"
+  },
+  {
+    "id": "2026-12-22-p1-cilantro",
+    "publish_at": "2026-12-22T06:00:00Z",
+    "kind": "challenge",
+    "topic": "what next: dinner preferences",
+    "topic_tag": "Английский язык",
+    "text": "Друг зовёт на ужин и пишет\n\nAnything you don’t eat?\n\nТы ешь всё. Если считать кинзу предметом бытовой химии 🌿\n\n➡️ Как по-английски попросить, чтобы кинзу поставили на стол отдельно? Хочется и ужин спасти, и повара не обидеть"
+  },
+  {
+    "id": "2026-12-22-r-street-number",
+    "publish_at": "2026-12-22T06:15:00Z",
+    "kind": "reveal",
+    "reply_to": "2026-12-21-p1-street-number",
+    "topic": "answer to conversation rescue: street number",
+    "topic_tag": "Английский язык",
+    "text": "✅ Did you say fifteen? One five?\nТы сказал пятнадцать? Один, пять?\n\nИли сразу\nCould you say the house number one digit at a time?\nМожешь назвать номер дома по одной цифре?\n\nТак собеседник меняет способ диктовать, а тебе не приходится в третий раз ловить разницу на слух"
+  },
+  {
+    "id": "2026-12-22-p2-bandwidth",
+    "publish_at": "2026-12-22T16:00:00Z",
+    "kind": "lesson",
+    "topic": "how to say: мне не до этого",
+    "topic_tag": "Английский язык",
+    "text": "Тебе присылают пять вариантов плитки для ванной за минуту до собеседования\n\nКак сказать по-английски «мне сейчас не до этого» и всё-таки остаться в семейном чате?\n\nI can’t think about tile right now. Can we look at it tonight?\n\nЯ сейчас вообще не могу думать о плитке. Давай вечером посмотрим?\n\nА если ответить I don’t care, дома могут решить, что тебе всё равно\n\nИ тогда придётся жить с той самой зелёной"
+  },
+  {
+    "id": "2026-12-23-p1-works-for-me",
+    "publish_at": "2026-12-23T06:00:00Z",
+    "kind": "quiz",
+    "topic": "what did they mean: That works for me",
+    "topic_tag": "Английский язык",
+    "text": "Предлагаешь встретиться в субботу в восемь утра. В ответ сухое\n\nThat works for me\n\nНи смайлика, ни восклицательного знака. Уже хочется дописать We can do Sunday instead 😅\n\n💬 Что тебе, скорее всего, ответили?\n\nA) Мне подходит\nB) У меня в это время работа\nC) Давай в другой день",
+    "answer": "A"
+  },
+  {
+    "id": "2026-12-23-r-cilantro",
+    "publish_at": "2026-12-23T06:15:00Z",
+    "kind": "reveal",
+    "reply_to": "2026-12-22-p1-cilantro",
+    "topic": "answer to what next: dinner preferences",
+    "topic_tag": "Английский язык",
+    "text": "✅ I’m not a big fan of cilantro. Could you serve it on the side?\nЯ не очень люблю кинзу. Можно подать её отдельно?\n\nЕсли друг ещё только собирается готовить, подойдёт и так\nCould you leave the cilantro out of mine?\nМожно в мою порцию не добавлять кинзу?\n\nВ первом случае кинза всё-таки попадёт на стол"
+  },
+  {
+    "id": "2026-12-24-p1-milk-left",
+    "publish_at": "2026-12-24T06:00:00Z",
+    "kind": "quiz",
+    "topic": "some vs any: groceries",
+    "topic_tag": "Английский язык",
+    "text": "В холодильнике стоит пакет молока. Судя по весу, кто-то оставил в нём ровно одну столовую ложку, чтобы не выбрасывать пакет\n\nНа вопрос Do we have any milk? слышишь два ответа\n\nA) We have some milk left\nB) We don’t have any milk left\n\n🥛 Кто технически прав, если речь о последней ложке?",
+    "answer": "A"
+  },
+  {
+    "id": "2026-12-24-r-works-for-me",
+    "publish_at": "2026-12-24T06:15:00Z",
+    "kind": "reveal",
+    "reply_to": "2026-12-23-p1-works-for-me",
+    "topic": "answer to what did they mean: That works for me",
+    "topic_tag": "Английский язык",
+    "text": "✅ Чаще всего это A) Мне подходит\n\nThat здесь про твоё предложение. Время устраивает, а вот насколько человек рад вставать в такую рань, по сообщению не узнать\n\nМожно уточнить место\nGreat, see you at the café at eight?\nОтлично, тогда в восемь в кафе?"
+  },
+  {
+    "id": "2026-12-24-p2-flow",
+    "publish_at": "2026-12-24T16:00:00Z",
+    "kind": "lesson",
+    "topic": "idiom: go with the flow",
+    "topic_tag": "Английский язык",
+    "text": "В групповом чате обсуждают, куда пойти после ужина. У тебя один план. Не участвовать в обсуждении ещё два часа\n\nI’m happy to go with the flow\n\nЯ за любой вариант, как решите, так и сделаем\n\nGo with the flow тут значит подстроиться под остальных\n\nА теперь важная поправка для тех, кому утром рано вставать\n\nAs long as I’m home by ten 😄"
+  },
+  {
+    "id": "2026-12-25-p1-holiday-call",
+    "publish_at": "2026-12-25T06:00:00Z",
+    "kind": "lesson",
+    "topic": "US holidays: returning a greeting",
+    "topic_tag": "Английский язык",
+    "text": "На последней секунде созвона коллега говорит Happy holidays!\n\nТы уже машешь рукой и вдруг начинаешь мысленно собирать целую поздравительную открытку на английском\n\nА хватит трёх слов\n\nThanks, you too!\nСпасибо, и тебе!\n\nЕсли точно знаешь, что у человека начинаются каникулы, можно добавить Enjoy the break!\n\nМикрофон, кстати, всё ещё выключен 🎄"
+  },
+  {
+    "id": "2026-12-25-r-milk-left",
+    "publish_at": "2026-12-25T06:15:00Z",
+    "kind": "reveal",
+    "reply_to": "2026-12-24-p1-milk-left",
+    "topic": "answer to some vs any: groceries",
+    "topic_tag": "Английский язык",
+    "text": "✅ A) We have some milk left\nНемного молока ещё есть\n\nWe don’t have any milk left значит, что молока совсем не осталось\n\nА если хочется сразу предупредить человека с миской хлопьев в руках, скажи\nThere’s a little left, but not enough for cereal"
+  },
+  {
+    "id": "2026-12-25-p2-second-helping",
+    "publish_at": "2026-12-25T16:00:00Z",
+    "kind": "lesson",
+    "topic": "english with a backbone: declining seconds",
+    "topic_tag": "Английский язык",
+    "text": "Последний кусок пирога медленно едет к твоей тарелке\n\nMore pie?\n\nМягко\nI’m good, thanks. It was delicious!\n\nТвёрдо, если уже уговаривают\nNo, really, I’m full\n\nС условием\nOnly if I can take it home!\n\nВ последнем случае ты берёшь кусок с собой\n\n🗣 А ты умеешь отказаться от добавки в гостях с первого раза?"
+  }
+]

@@ -1,0 +1,203 @@
+[
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-20-which-file.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "НА СОЗВОНЕ",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Коллега",
+            "text": "Open the file, please."
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "В чате три файла. Как переспросить?",
+        "photo": "brand/photos/desk-journal-laptop.jpg"
+      },
+      {
+        "template": "list",
+        "label": "НА СОЗВОНЕ",
+        "title": "Три файла. Какой открыть?",
+        "items": [
+          {
+            "text": "Can I ask a quick question?",
+            "sub": "Можно уточнить?"
+          },
+          {
+            "text": "Which file should I open?",
+            "sub": "Какой файл открыть?"
+          }
+        ],
+        "cta": "Можно сразу со второй фразы",
+        "photo": "brand/photos/desk-journal-laptop.jpg"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-21-street-number.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "ПО ТЕЛЕФОНУ",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Клиент",
+            "text": "It’s 15 Pine Street."
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Пятнадцать или пятьдесят? Как проверить адрес?"
+      },
+      {
+        "template": "list",
+        "label": "ПО ТЕЛЕФОНУ",
+        "title": "Проверь по цифрам",
+        "items": [
+          {
+            "text": "Did you say fifteen?",
+            "sub": "Ты сказал пятнадцать?"
+          },
+          {
+            "text": "One five?",
+            "sub": "Один, пять?"
+          }
+        ],
+        "cta": "Не нужно повторять весь адрес"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-22-cilantro.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "ПЕРЕД УЖИНОМ",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Друг",
+            "text": "Anything you don’t eat?"
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Как попросить без кинзы, если это просто дело вкуса?",
+        "photo": "brand/photos/kitchen-cooking.jpg"
+      },
+      {
+        "template": "list",
+        "label": "ПЕРЕД УЖИНОМ",
+        "title": "Кинзу отдельно",
+        "items": [
+          {
+            "text": "I’m not a fan of cilantro.",
+            "sub": "Я не очень люблю кинзу"
+          },
+          {
+            "text": "Could you put it on the side?",
+            "sub": "Можно подать её отдельно?"
+          }
+        ],
+        "cta": "Cilantro в США значит кинза",
+        "photo": "brand/photos/kitchen-cooking.jpg"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-24-milk-left.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "НА КУХНЕ",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Сосед",
+            "text": "Do we have any milk?"
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Как ответить, если молока осталось немного?",
+        "photo": "brand/photos/kitchen-mug-evening.jpg"
+      },
+      {
+        "template": "list",
+        "label": "НА КУХНЕ",
+        "title": "Загляни в холодильник",
+        "items": [
+          {
+            "text": "We have some milk left.",
+            "sub": "Ещё немного есть"
+          },
+          {
+            "text": "We don’t have any left.",
+            "sub": "Ничего не осталось"
+          }
+        ],
+        "cta": "Во второй фразе речь о молоке",
+        "photo": "brand/photos/kitchen-mug-evening.jpg"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-25-holiday-call.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "КОНЕЦ СОЗВОНА",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Коллега",
+            "text": "Happy holidays!"
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Как пожелать того же в ответ?"
+      },
+      {
+        "template": "list",
+        "label": "КОНЕЦ СОЗВОНА",
+        "title": "Можно очень коротко",
+        "items": [
+          {
+            "text": "Thanks, you too!",
+            "sub": "Спасибо, и тебе!"
+          },
+          {
+            "text": "Enjoy the break!",
+            "sub": "Хорошо отдохни!"
+          }
+        ],
+        "cta": "Второй вариант перед каникулами"
+      }
+    ]
+  }
+]
