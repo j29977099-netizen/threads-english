@@ -1,0 +1,43 @@
+[
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-26-get-around-to.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "ДОМА",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Друг",
+            "text": "Is the shelf up yet?"
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Полка всё ещё на полу. Как сказать, что руки не дошли?",
+        "photo": "brand/photos/sofa-thinking.jpg"
+      },
+      {
+        "template": "list",
+        "label": "ДОМА",
+        "title": "Пока не дошли руки",
+        "items": [
+          {
+            "text": "I haven’t gotten around to it yet.",
+            "sub": "Пока не дошли руки"
+          },
+          {
+            "text": "I finally got around to it!",
+            "sub": "Наконец-то руки дошли!"
+          }
+        ],
+        "cta": "It здесь про полку",
+        "photo": "brand/photos/sofa-thinking.jpg"
+      }
+    ]
+  }
+]
