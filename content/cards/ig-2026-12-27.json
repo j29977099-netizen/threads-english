@@ -1,0 +1,237 @@
+[
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-27-dog.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "НА ПРОГУЛКЕ",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Сосед",
+            "text": "This is Max."
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Макс виляет хвостом. Как узнать, можно ли его погладить?"
+      },
+      {
+        "template": "list",
+        "label": "НА ПРОГУЛКЕ",
+        "title": "Знакомство с Максом",
+        "items": [
+          {
+            "text": "Can I pet him?",
+            "sub": "Можно его погладить?"
+          },
+          {
+            "text": "Is he friendly?",
+            "sub": "Он дружелюбный?"
+          }
+        ],
+        "cta": "Pet здесь глагол"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-28-receipt.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "НА КАССЕ",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Кассир",
+            "text": "Paper or email?"
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Расслышал только email. Как уточнить, речь о чеке?",
+        "photo": "brand/photos/store-line.jpg"
+      },
+      {
+        "template": "list",
+        "label": "НА КАССЕ",
+        "title": "Сначала уточни",
+        "items": [
+          {
+            "text": "Do you mean the receipt?",
+            "sub": "Вы про чек?"
+          },
+          {
+            "text": "Paper, please.",
+            "sub": "Бумажный, пожалуйста"
+          }
+        ],
+        "cta": "В receipt буква p не читается",
+        "photo": "brand/photos/store-line.jpg"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-29-staying-in.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "НА РАБОТЕ",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Коллега",
+            "text": "Any plans for New Year’s Eve?"
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "В планах диван и пицца. Что ответить?",
+        "photo": "brand/photos/office-leaving.jpg"
+      },
+      {
+        "template": "list",
+        "label": "НА РАБОТЕ",
+        "title": "Встречаю дома",
+        "items": [
+          {
+            "text": "I’m staying in.",
+            "sub": "Останусь дома"
+          },
+          {
+            "text": "How about you?",
+            "sub": "А ты?"
+          }
+        ],
+        "cta": "Можно добавить Pizza and a movie",
+        "photo": "brand/photos/office-leaving.jpg"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-30-include.mp4",
+    "slides": [
+      {
+        "template": "list",
+        "label": "МОИ УЧЕНИКИ",
+        "title": "Зачем им английский?",
+        "items": [
+          "Несколько моих учеников переехали в США",
+          "Чтобы нормально жить в США",
+          "Чтобы добиться успеха в своём деле"
+        ],
+        "photo": "brand/photos/desk-journal-laptop.jpg"
+      },
+      {
+        "template": "phrase",
+        "label": "КАК ЭТО ПО-АНГЛИЙСКИ",
+        "phrase": "Does that include…?",
+        "meaning": "А сюда входит…?",
+        "examples": [
+          {
+            "en": "Does that include delivery?",
+            "ru": "А доставка входит в цену?"
+          },
+          {
+            "en": "Does that include installation?",
+            "ru": "А установка входит в цену?"
+          }
+        ],
+        "photo": "brand/photos/desk-journal-laptop.jpg"
+      }
+    ],
+    "countdown": "По-английски через",
+    "cover_prompt": "Как это по-английски, в конце ролика"
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2026-12-31-toast.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "ЗА СТОЛОМ",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Друг",
+            "text": "Your turn!"
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Твоя очередь говорить тост. Как уложиться в пару слов?"
+      },
+      {
+        "template": "list",
+        "label": "ЗА СТОЛОМ",
+        "title": "За что выпьем?",
+        "items": [
+          {
+            "text": "To old friends!",
+            "sub": "За старых друзей!"
+          },
+          {
+            "text": "To new beginnings!",
+            "sub": "За новые начинания!"
+          }
+        ],
+        "cta": "To и то, за что поднимаешь бокал"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2027-01-01-song.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "В КАФЕ",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Друг",
+            "text": "I love this song!"
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Песню тоже любишь, но название вылетело из головы. Как его спросить?"
+      },
+      {
+        "template": "list",
+        "label": "В КАФЕ",
+        "title": "Что за песня?",
+        "items": [
+          {
+            "text": "What’s it called?",
+            "sub": "Как она называется?"
+          },
+          {
+            "text": "Who sings it?",
+            "sub": "Кто её поёт?"
+          }
+        ],
+        "cta": "It здесь про песню"
+      }
+    ]
+  }
+]

@@ -883,6 +883,426 @@
         "series": "🗽 Идиома дня",
         "topic": "idiom: in the long run"
       }
+    },
+    {
+      "day": 61,
+      "date": "2027-01-08",
+      "p1": {
+        "cat": "V",
+        "series": "☕️ Как говорят в США",
+        "topic": "asking for a different size"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "💪 Английский с характером",
+        "topic": "refusing to cover a shift"
+      }
+    },
+    {
+      "day": 62,
+      "date": "2027-01-09",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Проверь себя",
+        "topic": "ordering tap water"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: a piece of cake"
+      }
+    },
+    {
+      "day": 63,
+      "date": "2027-01-10",
+      "p1": {
+        "cat": "T",
+        "series": "🗣 Вопрос аудитории",
+        "topic": "a word learned from a sign"
+      },
+      "p2": {
+        "cat": "T",
+        "series": "Совет",
+        "topic": "starting again with a voicemail"
+      }
+    },
+    {
+      "day": 64,
+      "date": "2027-01-11",
+      "p1": {
+        "cat": "Q",
+        "series": "🛟 Спасаем разговор",
+        "topic": "missed an exit in a taxi"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: miss the boat"
+      }
+    },
+    {
+      "day": 65,
+      "date": "2027-01-12",
+      "p1": {
+        "cat": "Q",
+        "series": "➡️ А дальше что?",
+        "topic": "new coworker introduces herself"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "Как сказать по-английски",
+        "topic": "how to say: мне без разницы"
+      }
+    },
+    {
+      "day": 66,
+      "date": "2027-01-13",
+      "p1": {
+        "cat": "Q",
+        "series": "💬 Что он имел в виду?",
+        "topic": "I’m all set at checkout"
+      },
+      "p2": {
+        "cat": "B",
+        "series": "🎓 Мои ученики",
+        "topic": "students: dubai"
+      }
+    },
+    {
+      "day": 67,
+      "date": "2027-01-14",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Проверь себя",
+        "topic": "borrow vs lend at work"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: play it by ear"
+      }
+    },
+    {
+      "day": 68,
+      "date": "2027-01-15",
+      "p1": {
+        "cat": "V",
+        "series": "☕️ Как говорят в США",
+        "topic": "ordering a half portion"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "💪 Английский с характером",
+        "topic": "declining to lend a car"
+      }
+    },
+    {
+      "day": 69,
+      "date": "2027-01-16",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Проверь себя",
+        "topic": "choosing a seat at the movies"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: under the weather"
+      }
+    },
+    {
+      "day": 70,
+      "date": "2027-01-17",
+      "p1": {
+        "cat": "T",
+        "series": "🗣 Вопрос аудитории",
+        "topic": "a local place to recommend"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "✏️ Было → стало",
+        "topic": "telling a friend why a cafe stands out"
+      }
+    },
+    {
+      "day": 71,
+      "date": "2027-01-18",
+      "p1": {
+        "cat": "Q",
+        "series": "🛟 Спасаем разговор",
+        "topic": "forgot a password on a support call"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: hit a snag"
+      }
+    },
+    {
+      "day": 72,
+      "date": "2027-01-19",
+      "p1": {
+        "cat": "Q",
+        "series": "➡️ А дальше что?",
+        "topic": "neighbor asks about a noisy pipe"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "Как сказать по-английски",
+        "topic": "how to say: я уточню"
+      }
+    },
+    {
+      "day": 73,
+      "date": "2027-01-20",
+      "p1": {
+        "cat": "Q",
+        "series": "💬 Что он имел в виду?",
+        "topic": "I’m good after an offer"
+      },
+      "p2": {
+        "cat": "B",
+        "series": "🎓 Мои ученики",
+        "topic": "students: russia"
+      }
+    },
+    {
+      "day": 74,
+      "date": "2027-01-21",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Проверь себя",
+        "topic": "fun vs funny at a party"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: break the ice"
+      }
+    },
+    {
+      "day": 75,
+      "date": "2027-01-22",
+      "p1": {
+        "cat": "V",
+        "series": "☕️ Как говорят в США",
+        "topic": "a waitlist at a restaurant"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "💪 Английский с характером",
+        "topic": "asking guests to take off shoes"
+      }
+    },
+    {
+      "day": 76,
+      "date": "2027-01-23",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Проверь себя",
+        "topic": "trying on boots"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: sleep on it"
+      }
+    },
+    {
+      "day": 77,
+      "date": "2027-01-24",
+      "p1": {
+        "cat": "T",
+        "series": "🗣 Вопрос аудитории",
+        "topic": "the last phrase you overheard"
+      },
+      "p2": {
+        "cat": "T",
+        "series": "Совет",
+        "topic": "starting again with one short audio clip"
+      }
+    },
+    {
+      "day": 78,
+      "date": "2027-01-25",
+      "p1": {
+        "cat": "Q",
+        "series": "🛟 Спасаем разговор",
+        "topic": "wrong package at the front desk"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: up in the air"
+      }
+    },
+    {
+      "day": 79,
+      "date": "2027-01-26",
+      "p1": {
+        "cat": "Q",
+        "series": "➡️ А дальше что?",
+        "topic": "a friend asks about a new gym"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "Как сказать по-английски",
+        "topic": "how to say: я пока присматриваюсь"
+      }
+    },
+    {
+      "day": 80,
+      "date": "2027-01-27",
+      "p1": {
+        "cat": "Q",
+        "series": "💬 Что он имел в виду?",
+        "topic": "you got it after asking for a favor"
+      },
+      "p2": {
+        "cat": "B",
+        "series": "🎓 Мои ученики",
+        "topic": "students: all"
+      }
+    },
+    {
+      "day": 81,
+      "date": "2027-01-28",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Проверь себя",
+        "topic": "late vs lately with a client"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: back on track"
+      }
+    },
+    {
+      "day": 82,
+      "date": "2027-01-29",
+      "p1": {
+        "cat": "V",
+        "series": "☕️ Как говорят в США",
+        "topic": "a broken parking meter"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "💪 Английский с характером",
+        "topic": "setting a limit on weekend work"
+      }
+    },
+    {
+      "day": 83,
+      "date": "2027-01-30",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Проверь себя",
+        "topic": "buying stamps"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: a long shot"
+      }
+    },
+    {
+      "day": 84,
+      "date": "2027-01-31",
+      "p1": {
+        "cat": "T",
+        "series": "🗣 Вопрос аудитории",
+        "topic": "a place where you read English"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "✏️ Было → стало",
+        "topic": "why a joke fell flat"
+      }
+    },
+    {
+      "day": 85,
+      "date": "2027-02-01",
+      "p1": {
+        "cat": "Q",
+        "series": "🛟 Спасаем разговор",
+        "topic": "a name misspelled at reception"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: ring a bell"
+      }
+    },
+    {
+      "day": 86,
+      "date": "2027-02-02",
+      "p1": {
+        "cat": "Q",
+        "series": "➡️ А дальше что?",
+        "topic": "a colleague offers a ride"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "Как сказать по-английски",
+        "topic": "how to say: я по пути"
+      }
+    },
+    {
+      "day": 87,
+      "date": "2027-02-03",
+      "p1": {
+        "cat": "Q",
+        "series": "💬 Что он имел в виду?",
+        "topic": "I’m down after a lunch invitation"
+      },
+      "p2": {
+        "cat": "B",
+        "series": "🎓 Мои ученики",
+        "topic": "students: usa"
+      }
+    },
+    {
+      "day": 88,
+      "date": "2027-02-04",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Проверь себя",
+        "topic": "bring vs take at the office"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: in a nutshell"
+      }
+    },
+    {
+      "day": 89,
+      "date": "2027-02-05",
+      "p1": {
+        "cat": "V",
+        "series": "☕️ Как говорят в США",
+        "topic": "joining a library"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "💪 Английский с характером",
+        "topic": "declining a call while driving"
+      }
+    },
+    {
+      "day": 90,
+      "date": "2027-02-06",
+      "p1": {
+        "cat": "Q",
+        "series": "🧩 Проверь себя",
+        "topic": "an extra charge at a hotel"
+      },
+      "p2": {
+        "cat": "V",
+        "series": "🗽 Идиома дня",
+        "topic": "idiom: on the house"
+      }
     }
   ]
 }

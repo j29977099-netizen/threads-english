@@ -1,0 +1,19 @@
+[
+  {
+    "template": "phrase",
+    "label": "КАК ЭТО ПО-АНГЛИЙСКИ",
+    "phrase": "Does that include…?",
+    "meaning": "А сюда входит…?",
+    "examples": [
+      {
+        "en": "Does that include delivery?",
+        "ru": "А доставка входит в цену?"
+      },
+      {
+        "en": "Does that include installation?",
+        "ru": "А установка входит в цену?"
+      }
+    ],
+    "out": "media/2026-12-30-include.png"
+  }
+]
