@@ -1,0 +1,33 @@
+[
+  {
+    "template": "reel",
+    "out": "media/ig/2027-01-02-charger.mp4",
+    "slides": [
+      {
+        "template": "quiz",
+        "label": "В ДОРОГЕ",
+        "title": "Остался 1% заряда",
+        "sentence": "Билет в телефоне. Как попросить у друга зарядку?",
+        "options": [
+          "Can I borrow your charger?",
+          "Can you borrow me your charger?",
+          "Can I lend you my charger?"
+        ]
+      },
+      {
+        "template": "answer",
+        "label": "ОТВЕТ",
+        "title": "Ответ A",
+        "answer": "Can I borrow your charger?",
+        "why": [
+          "Borrow значит взять на время",
+          "Lend значит дать на время"
+        ],
+        "examples": [
+          "Can you lend me your charger?",
+          "Можно одолжить у тебя зарядку?"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "2027-01-02-p1-charger",
+    "publish_at": "2027-01-02T06:00:00Z",
+    "kind": "quiz",
+    "topic": "borrow vs lend: a phone charger",
+    "topic_tag": "Английский язык",
+    "answer": "A",
+    "text": "У тебя 1% зарядки. Билет на поезд в телефоне. И тут друг достаёт зарядку 😅\n\nТы хочешь взять её на пару минут. Что скажешь?\n\nA) Can I borrow your charger?\nB) Can you borrow me your charger?\nC) Can I lend you my charger?\n\n🧩 В одном из вариантов ты сам предлагаешь другу зарядку. Заметил, в каком?"
+  },
+  {
+    "id": "2027-01-02-i-fresh-air",
+    "publish_at": "2027-01-02T16:00:00Z",
+    "kind": "lesson",
+    "topic": "idiom: a breath of fresh air",
+    "topic_tag": "Английский язык",
+    "text": "Новый начальник отменил пятничный созвон и прислал вместо него три строчки в чате\n\nКоллега пишет He’s a breath of fresh air\n\n🗽 Да, по-русски мы тоже говорим глоток свежего воздуха. Так можно сказать и о человеке, с которым что-то наконец изменилось к лучшему\n\nThe new boss is a breath of fresh air\nС новым начальником прямо легче дышать\n\nКакой созвон ты бы первым заменил сообщением?"
+  },
+  {
+    "id": "2027-01-03-r-charger",
+    "publish_at": "2027-01-03T06:15:00Z",
+    "kind": "reveal",
+    "reply_to": "2027-01-02-p1-charger",
+    "topic": "answer to borrow vs lend: a phone charger",
+    "topic_tag": "Английский язык",
+    "text": "✅ A) Can I borrow your charger?\nМожно взять твою зарядку?\n\nBorrow значит взять на время, lend значит дать на время\n\nВ варианте C ты предлагаешь свою зарядку. Очень щедро, учитывая твой 1% 😄\n\nА чтобы попросить чужую в варианте B, меняем один глагол\nCan you lend me your charger?"
+  }
+]
