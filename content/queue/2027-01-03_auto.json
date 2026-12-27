@@ -1,0 +1,140 @@
+[
+  {
+    "id": "2027-01-03-p1-later",
+    "publish_at": "2027-01-03T06:00:00Z",
+    "kind": "lesson",
+    "topic": "changing plans with a friend",
+    "topic_tag": "Английский язык",
+    "text": "Друг пишет Can we meet an hour later?\n\nМожно на час позже?\n\nМожно. Есть маленький нюанс. Ты уже в кафе и на пенке твоего капучино успело утонуть сердечко\n\n📚 I agree to the new time\nТакое ощущение, что вы подписали допсоглашение\n\n🇺🇸 Sure, but coffee’s on you!\nЛадно, но кофе с тебя!\n\nА за час ожидания я бы ещё и чизкейк попросил 😄"
+  },
+  {
+    "id": "2027-01-03-p2-book",
+    "publish_at": "2027-01-03T16:00:00Z",
+    "kind": "lesson",
+    "topic": "before and after: a book review",
+    "topic_tag": "Английский язык",
+    "text": "✏️ Два отзыва об одной книге\n\nIt was interesting\nБыло интересно\n\nI missed my stop twice\nЯ дважды проехал свою остановку\n\nПосле второго мне уже хочется узнать название\n\nА теперь попробуй так же посоветовать сериал. Без слов good, great и amazing. Я попробую угадать, что за сериал 👀"
+  },
+  {
+    "id": "2027-01-04-p1-bakery",
+    "publish_at": "2027-01-04T06:00:00Z",
+    "kind": "challenge",
+    "topic": "conversation rescue: forgot the bakery name",
+    "topic_tag": "Английский язык",
+    "text": "🛟 Ты помнишь, что у них зелёная дверь, булочки с корицей и вечно нет сдачи. Название пекарни? Понятия не имеешь\n\nА подруга уже спрашивает Which bakery?\n\nОна напротив банка, рядом с книжным\n\nКак объяснишь по-английски, куда идти? Можно вообще без слова bakery"
+  },
+  {
+    "id": "2027-01-05-r-bakery",
+    "publish_at": "2027-01-05T06:15:00Z",
+    "kind": "reveal",
+    "reply_to": "2027-01-04-p1-bakery",
+    "topic": "answer to conversation rescue: forgot the bakery name",
+    "topic_tag": "Английский язык",
+    "text": "✅ The one across from the bank. Та, что напротив банка\n\nПодруга уже сказала bakery, поэтому вместо повторения хватит the one\n\nЕсли банков два, добавь ещё один ориентир 👇\nIt’s next to the bookstore. Она рядом с книжным"
+  },
+  {
+    "id": "2027-01-04-i-ropes",
+    "publish_at": "2027-01-04T16:00:00Z",
+    "kind": "lesson",
+    "topic": "idiom: learn the ropes",
+    "topic_tag": "Английский язык",
+    "text": "🗽 Первый день на работе. Вроде всё понятно, кроме того, как попасть обратно в офис после обеда\n\nLearn the ropes дословно значит изучить верёвки. А на работе это освоиться, разобраться, что к чему\n\nI’m still learning the ropes\nЯ пока осваиваюсь\n\nSam helped me learn the ropes\nСэм помог мне войти в курс дела\n\nЧто тебе на новой работе пришлось выяснять методом тыка?"
+  },
+  {
+    "id": "2027-01-05-p1-bug",
+    "publish_at": "2027-01-05T06:00:00Z",
+    "kind": "challenge",
+    "topic": "what next: coworker asks about current task",
+    "topic_tag": "Английский язык",
+    "text": "➡️ Коллега заглядывает через плечо\n\nWhat are you working on?\n\nНа экране зависший сайт. Ты уже минут двадцать пытаешься понять, почему он завис\n\nКак ответишь коллеге и заодно попросишь его взглянуть?\n\nНапиши две короткие фразы на английском, пока сайт сам не заработал 🙃"
+  },
+  {
+    "id": "2027-01-06-r-bug",
+    "publish_at": "2027-01-06T06:15:00Z",
+    "kind": "reveal",
+    "reply_to": "2027-01-05-p1-bug",
+    "topic": "answer to what next: coworker asks about current task",
+    "topic_tag": "Английский язык",
+    "text": "✅ I’m trying to figure out why it froze. Пытаюсь понять, почему он завис\nCan you take a look? Можешь взглянуть?\n\nЕсли спросить напрямую, получится Why did it freeze? А внутри фразы did исчезает и прошедшее время возвращается к глаголу. Получается why it froze"
+  },
+  {
+    "id": "2027-01-05-s-late",
+    "publish_at": "2027-01-05T16:00:00Z",
+    "kind": "lesson",
+    "topic": "how to say: я не успеваю",
+    "topic_tag": "Английский язык",
+    "text": "Как сказать по-английски «я не успеваю»? 👀\n\nТы ещё в такси, а друзья уже в кино\nI’m running late. Я опаздываю\n\nДо конца экзамена минута\nI’m running out of time. Время на исходе\n\nПоезд уже у платформы\nI’m not going to make it. Я не успею\n\nКоллега листает слайды со скоростью света\nI can’t keep up. Я не успеваю за тобой\n\nИ ловушка. I’m out of time значит, что время уже вышло. А с running ещё можно успеть"
+  },
+  {
+    "id": "2027-01-06-p1-back",
+    "publish_at": "2027-01-06T06:00:00Z",
+    "kind": "quiz",
+    "topic": "what did they mean: Let me get back to you",
+    "topic_tag": "Английский язык",
+    "text": "💬 Просишь коллегу поменяться сменами в пятницу. В ответ прилетает\n\nLet me get back to you\n\nУже можно брать билеты на концерт?\n\nA) Да, коллега согласился\nB) С ответом к тебе вернутся позже\nC) Тебя просят перезвонить\n\nКакую букву выбираешь?",
+    "answer": "B"
+  },
+  {
+    "id": "2027-01-07-r-back",
+    "publish_at": "2027-01-07T06:15:00Z",
+    "kind": "reveal",
+    "reply_to": "2027-01-06-p1-back",
+    "topic": "answer to what did they mean: Let me get back to you",
+    "topic_tag": "Английский язык",
+    "text": "✅ Чаще всего это B) С ответом к тебе вернутся позже\n\nСогласия пока нет. И когда именно тебе ответят, тоже непонятно\n\nЕсли билеты вот-вот раскупят, можно уточнить\nCould you let me know by noon? Сможешь дать знать до полудня?"
+  },
+  {
+    "id": "2027-01-06-p2-students-keep-level",
+    "publish_at": "2027-01-06T16:00:00Z",
+    "kind": "lesson",
+    "topic": "students: keep-level",
+    "topic_tag": "Английский язык",
+    "text": "🎓 Зачем идти к преподавателю, если ты и так хорошо говоришь по-английски?\n\nУ нескольких моих учеников уже довольно высокий уровень. Они продолжают заниматься, потому что понимают, что без практики навык теряется и уровень падает\n\nМне тут нравится фраза keep my English sharp, поддерживать английский в форме\n\nНапример, I read to keep my English sharp. Читаю, чтобы не терять навык\n\n🗣 А где у тебя получается именно поговорить на английском за пределами уроков?",
+    "image": "media/2027-01-06-sharp.png",
+    "alt_text": "Keep my English sharp значит поддерживать английский в форме. I read to keep my English sharp. Читаю, чтобы не терять навык. How do you keep your English sharp? Как ты поддерживаешь свой уровень?"
+  },
+  {
+    "id": "2027-01-07-p1-bags",
+    "publish_at": "2027-01-07T06:00:00Z",
+    "kind": "quiz",
+    "topic": "fewer vs less: bags and space",
+    "topic_tag": "Английский язык",
+    "text": "🧩 В прошлый раз в багажник влезло всё. В этот раз даже крышка не закрывается\n\nСумок меньше, места тоже меньше. Как это сказать по-английски?\n\nA) More bags, less space\nB) Fewer bags, less space\nC) Fewer bags, more space\n\nПиши букву. А я пока выясню, кто взял с собой кофемашину",
+    "answer": "B"
+  },
+  {
+    "id": "2027-01-08-r-bags",
+    "publish_at": "2027-01-08T06:15:00Z",
+    "kind": "reveal",
+    "reply_to": "2027-01-07-p1-bags",
+    "topic": "answer to fewer vs less: bags and space",
+    "topic_tag": "Английский язык",
+    "text": "✅ Правильно B) Fewer bags, less space\n\nСумки считаем по штукам, поэтому fewer bags. А когда речь о том, сколько осталось места в багажнике, берём less space\n\nС парковкой забавно. Fewer parking spaces значит меньше парковочных мест. Тут их уже можно пересчитать"
+  },
+  {
+    "id": "2027-01-07-i-long-run",
+    "publish_at": "2027-01-07T16:00:00Z",
+    "kind": "lesson",
+    "topic": "idiom: in the long run",
+    "topic_tag": "Английский язык",
+    "text": "🗽 Дешёвый принтер и картриджи по цене самого принтера. Вот где пригодится in the long run\n\nБуквально что-то вроде «в длинном забеге». По смыслу в итоге, если смотреть на долгий срок\n\nIt’ll cost more in the long run\nВ итоге это обойдётся дороже\n\nYou’ll save time in the long run\nВ долгосрочной перспективе ты сэкономишь время\n\nКакая экономия тебе в итоге дорого обошлась?"
+  },
+  {
+    "id": "2027-01-08-p1-size",
+    "publish_at": "2027-01-08T06:00:00Z",
+    "kind": "lesson",
+    "topic": "fitting room: the next size up",
+    "topic_tag": "Английский язык",
+    "text": "☕️ Куртка села идеально. Осталось проверить, можно ли в ней согнуть руки\n\nИз-за шторки уже спрашивают How does it fit? Как сидит?\n\nIt’s a little tight\nНемного тесновато\n\nCan I try the next size up?\nМожно примерить на размер больше?\n\nА если в рукавах исчезли обе руки вместе с телефоном, меняем up на down\n\nDo you have the next size down?\nЕсть на размер меньше?",
+    "image": "media/2027-01-08-size.png",
+    "alt_text": "The next size up значит на размер больше. Can I try the next size up? Можно примерить на размер больше? Do you have the next size down? Есть на размер меньше?"
+  },
+  {
+    "id": "2027-01-08-p2-shift",
+    "publish_at": "2027-01-08T16:00:00Z",
+    "kind": "lesson",
+    "topic": "english with a backbone: declining a shift",
+    "topic_tag": "Английский язык",
+    "text": "💪 Коллега просит выйти за него в воскресенье. У тебя из планов поспать и ни с кем не разговаривать\n\nМягко\nSorry, I can’t this Sunday\nИзвини, в это воскресенье не смогу\n\nТвёрдо\nI’m not available on Sundays\nПо воскресеньям я не работаю\n\nС условием\nI can do it if you take my Friday shift\nМогу, если возьмёшь мою пятничную смену\n\nЕсли уже знаешь, что не выйдешь, я бы убрал maybe. Человек может решить, что стоит подождать\n\n🗣 Тебе легко отказать без объяснений?"
+  }
+]

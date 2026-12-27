@@ -1,0 +1,36 @@
+[
+  {
+    "template": "phrase",
+    "label": "В РАЗГОВОРЕ",
+    "phrase": "keep my English sharp",
+    "meaning": "поддерживать английский в форме",
+    "examples": [
+      {
+        "en": "I read to keep my English sharp.",
+        "ru": "Читаю, чтобы не терять навык"
+      },
+      {
+        "en": "How do you keep your English sharp?",
+        "ru": "Как ты поддерживаешь свой уровень?"
+      }
+    ],
+    "out": "media/2027-01-06-sharp.png"
+  },
+  {
+    "template": "phrase",
+    "label": "В ПРИМЕРОЧНОЙ",
+    "phrase": "the next size up",
+    "meaning": "на размер больше",
+    "examples": [
+      {
+        "en": "Can I try the next size up?",
+        "ru": "Можно примерить на размер больше?"
+      },
+      {
+        "en": "Do you have the next size down?",
+        "ru": "Есть на размер меньше?"
+      }
+    ],
+    "out": "media/2027-01-08-size.png"
+  }
+]

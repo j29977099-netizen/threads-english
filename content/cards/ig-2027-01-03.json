@@ -1,0 +1,229 @@
+[
+  {
+    "template": "reel",
+    "out": "media/ig/2027-01-03-later.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "ПЛАНЫ",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Друг",
+            "text": "Can we meet an hour later?"
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Ты уже в кафе. Как согласиться и попросить кофе в награду?"
+      },
+      {
+        "template": "list",
+        "label": "ПЛАНЫ",
+        "title": "Ладно, но кофе с тебя",
+        "items": [
+          {
+            "text": "Sure, I’m already here.",
+            "sub": "Ладно, я уже здесь"
+          },
+          {
+            "text": "Coffee’s on you, though.",
+            "sub": "Только кофе с тебя"
+          }
+        ],
+        "cta": "On you здесь про оплату"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2027-01-04-bakery.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "В ГОРОДЕ",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Подруга",
+            "text": "Which bakery?"
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Название вылетело из головы. Как объяснить, что она напротив банка?",
+        "photo": "brand/photos/conversation-puzzled.jpg"
+      },
+      {
+        "template": "list",
+        "label": "В ГОРОДЕ",
+        "title": "Обойдёмся без названия",
+        "items": [
+          {
+            "text": "The one across from the bank.",
+            "sub": "Та, что напротив банка"
+          },
+          {
+            "text": "It’s next to the bookstore.",
+            "sub": "Она рядом с книжным"
+          }
+        ],
+        "cta": "The one заменяет название",
+        "photo": "brand/photos/conversation-puzzled.jpg"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2027-01-05-bug.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "НА РАБОТЕ",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Коллега",
+            "text": "What are you working on?"
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Как сказать, что ищешь причину сбоя, и попросить помощи?",
+        "photo": "brand/photos/office-leaving.jpg"
+      },
+      {
+        "template": "list",
+        "label": "НА РАБОТЕ",
+        "title": "Когда сайт завис",
+        "items": [
+          {
+            "text": "I’m trying to figure out why it froze.",
+            "sub": "Пытаюсь понять, почему он завис"
+          },
+          {
+            "text": "Can you take a look?",
+            "sub": "Можешь взглянуть?"
+          }
+        ],
+        "cta": "Freeze о сайте значит зависнуть",
+        "photo": "brand/photos/office-leaving.jpg"
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2027-01-06-sharp.mp4",
+    "slides": [
+      {
+        "template": "list",
+        "label": "МОИ УЧЕНИКИ",
+        "title": "Зачем продолжать?",
+        "items": [
+          "У нескольких моих учеников уже высокий уровень",
+          "Они продолжают заниматься, чтобы не терять навык"
+        ],
+        "photo": "brand/photos/laptop-video-lesson.jpg"
+      },
+      {
+        "template": "phrase",
+        "label": "В РАЗГОВОРЕ",
+        "phrase": "keep my English sharp",
+        "meaning": "поддерживать английский в форме",
+        "examples": [
+          {
+            "en": "I read to keep my English sharp.",
+            "ru": "Читаю, чтобы не терять навык"
+          },
+          {
+            "en": "How do you keep your English sharp?",
+            "ru": "Как ты поддерживаешь свой уровень?"
+          }
+        ],
+        "photo": "brand/photos/laptop-video-lesson.jpg"
+      }
+    ],
+    "countdown": "По-английски через",
+    "cover_prompt": "Как это по-английски, в конце ролика"
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2027-01-07-bags.mp4",
+    "slides": [
+      {
+        "template": "quiz",
+        "label": "В ДОРОГЕ",
+        "title": "Багажник не закрылся",
+        "sentence": "Как сказать, что сумок меньше и места тоже меньше?",
+        "options": [
+          "More bags, less space",
+          "Fewer bags, less space",
+          "Fewer bags, more space"
+        ]
+      },
+      {
+        "template": "answer",
+        "label": "ОТВЕТ",
+        "title": "Ответ B",
+        "answer": "Fewer bags, less space",
+        "why": [
+          "Fewer bags значит меньше сумок",
+          "Less space значит меньше места"
+        ],
+        "examples": [
+          "We packed fewer bags this time.",
+          "В этот раз мы взяли меньше сумок"
+        ]
+      }
+    ]
+  },
+  {
+    "template": "reel",
+    "out": "media/ig/2027-01-08-size.mp4",
+    "slides": [
+      {
+        "template": "chat",
+        "label": "В МАГАЗИНЕ",
+        "messages": [
+          {
+            "from": "them",
+            "name": "Продавец",
+            "text": "How does it fit?"
+          },
+          {
+            "from": "me",
+            "name": "Ты",
+            "typing": true
+          }
+        ],
+        "question": "Куртка тесная. Как попросить на размер больше?",
+        "photo": "brand/photos/store-line.jpg"
+      },
+      {
+        "template": "list",
+        "label": "В МАГАЗИНЕ",
+        "title": "Почти подошло",
+        "items": [
+          {
+            "text": "It’s a little tight.",
+            "sub": "Немного тесновато"
+          },
+          {
+            "text": "Can I try the next size up?",
+            "sub": "Можно на размер больше?"
+          }
+        ],
+        "cta": "А на размер меньше будет the next size down"
+      }
+    ]
+  }
+]
