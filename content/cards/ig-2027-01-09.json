@@ -1,0 +1,44 @@
+[
+  {
+    "template": "reel",
+    "out": "media/ig/2027-01-09-tap.mp4",
+    "slides": [
+      {
+        "template": "quiz",
+        "label": "В КАФЕ",
+        "situation": "Бариста берёт бутылку",
+        "bubble": "Still or sparkling?",
+        "question": "Как попросить воду из-под крана?",
+        "options": [
+          "Still water, please.",
+          "Tap water, please.",
+          "Sparkling water, please."
+        ],
+        "photo": "brand/photos/barista-counter.jpg",
+        "focus": [
+          0.7,
+          0.3
+        ]
+      },
+      {
+        "template": "answer",
+        "label": "ОТВЕТ",
+        "title": "Ответ B",
+        "answer": "Tap water, please.",
+        "why": [
+          "Tap water значит вода из-под крана",
+          "Still значит без газа, sparkling с газом"
+        ],
+        "examples": [
+          "Just tap water, thanks!",
+          "Просто из-под крана, спасибо!"
+        ],
+        "photo": "brand/photos/barista-counter.jpg",
+        "focus": [
+          0.7,
+          0.3
+        ]
+      }
+    ]
+  }
+]

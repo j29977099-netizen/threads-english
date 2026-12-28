@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ig-2027-01-09-tap",
+    "publish_at": "2027-01-09T15:00:00Z",
+    "kind": "quiz",
+    "topic": "ordering tap water",
+    "text": "Слово still не спасёт от бутылки воды в счёте 💧\n\nОтвет в конце ролика 👀\nОдно слово уточняет, откуда вода, а два других говорят о газе\n\nЧто ты обычно просишь в кафе к кофе?\n\n#английскийязык #американскийанглийский #английскийонлайн #учиманглийский #разговорныйанглийский",
+    "video": "media/ig/2027-01-09-tap.mp4",
+    "cover": "media/ig/2027-01-09-tap-cover.jpg",
+    "alt_text": [
+      "Бариста спрашивает Still or sparkling? Как попросить воду из-под крана? A) Still water, please. B) Tap water, please. C) Sparkling water, please.",
+      "Ответ B) Tap water, please. Tap water значит вода из-под крана. Still значит без газа, sparkling с газом. Just tap water, thanks! Просто из-под крана, спасибо!"
+    ],
+    "answer": "B"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "2027-01-09-p1-tap",
+    "publish_at": "2027-01-09T06:00:00Z",
+    "kind": "quiz",
+    "topic": "ordering tap water",
+    "topic_tag": "Английский язык",
+    "text": "🧩 В кафе в США ты просишь воды. Бариста уже тянется за бутылкой, а тебе бы просто воды из-под крана\n\nStill or sparkling?\n\nЧто скажешь, пока крышка ещё на месте?\n\nA) Still water, please\nB) Tap water, please\nC) Sparkling water, please\n\nПиши букву в комментариях. Если в голове спорят два варианта, какие?",
+    "answer": "B"
+  },
+  {
+    "id": "2027-01-10-r-tap",
+    "publish_at": "2027-01-10T06:15:00Z",
+    "kind": "reveal",
+    "reply_to": "2027-01-09-p1-tap",
+    "topic": "answer to ordering tap water",
+    "topic_tag": "Английский язык",
+    "text": "✅ Правильно B) Tap water, please\n\nStill значит без газа, так что с вариантом A тебе вполне могут открыть бутылку. Sparkling значит с газом\n\nЕсли бариста уже взял бутылку, можно поправиться на ходу\nActually, just tap water, thanks!\nА можно просто из-под крана, спасибо!"
+  },
+  {
+    "id": "2027-01-09-i-park",
+    "publish_at": "2027-01-09T16:00:00Z",
+    "kind": "lesson",
+    "topic": "idiom: a walk in the park",
+    "topic_tag": "Английский язык",
+    "text": "🗽 Какая ещё прогулка в парке, мы же про переезд?\n\nA walk in the park буквально так и переводится. А говорят так про то, что даётся легко\n\nPacking was a walk in the park\nСобрать вещи было проще простого\n\nGetting the couch up to the fifth floor was no walk in the park\nА вот затащить диван на пятый этаж было ещё той задачей\n\nЧто у тебя при переезде вызывает больше всего вопросов? И как, кстати, этот диван вообще попал в квартиру?"
+  }
+]
